@@ -17,65 +17,32 @@ body{
     radial-gradient(ellipse 40% 35% at 55% 55%, rgba(15,110,86,0.09) 0%, transparent 65%);
   color:#f0f0f0;
 }
-
-/* ── HEADER ── */
-.mi-header{
-  display:flex;align-items:center;gap:14px;
-  padding:13px 20px;
-  background:rgba(14,14,18,0.88);
-  border-bottom:1px solid rgba(227,28,121,0.22);
-  backdrop-filter:blur(10px);
-  position:sticky;top:0;z-index:100;
-}
+.mi-header{display:flex;align-items:center;gap:14px;padding:13px 20px;background:rgba(14,14,18,0.88);border-bottom:1px solid rgba(227,28,121,0.22);backdrop-filter:blur(10px);position:sticky;top:0;z-index:100;}
 .mi-logo{display:flex;align-items:center;gap:9px;flex-shrink:0}
 .mi-wordmark{font-size:15px;font-weight:800;color:#fff;letter-spacing:1.5px;text-transform:uppercase;display:flex;align-items:center;gap:5px;line-height:1}
 .mi-ink-block{background:#E31C79;color:#fff;padding:3px 7px;border-radius:2px;font-weight:800;letter-spacing:1.5px;font-size:15px}
 .mi-sep{width:1px;height:26px;background:rgba(255,255,255,0.13);flex-shrink:0}
 .mi-prog-title{font-size:13px;font-weight:600;color:#fff}
 .mi-prog-sub{font-size:11px;color:rgba(255,255,255,0.42);margin-top:1px}
-.mi-pill{margin-left:auto;font-size:10px;padding:3px 10px;border-radius:20px;
-  background:rgba(227,28,121,0.14);border:0.5px solid rgba(227,28,121,0.38);
-  color:#E31C79;white-space:nowrap;flex-shrink:0}
-
-/* ── CONTENT CARD ── */
-.card{
-  margin:16px;
-  padding:18px 16px;
-  background:rgba(18,18,24,0.80);
-  border:0.5px solid rgba(255,255,255,0.07);
-  border-radius:14px;
-  backdrop-filter:blur(6px);
-}
-
-/* ── TOP TABS ── */
-.tab-row{display:flex;border-bottom:1px solid rgba(255,255,255,0.09);margin-bottom:1.1rem}
-.tab{padding:8px 16px;font-size:13px;color:rgba(255,255,255,0.42);cursor:pointer;
-  border-bottom:2px solid transparent;margin-bottom:-1px;white-space:nowrap;transition:color .15s,border-color .15s}
+.mi-pill{margin-left:auto;font-size:10px;padding:3px 10px;border-radius:20px;background:rgba(227,28,121,0.14);border:0.5px solid rgba(227,28,121,0.38);color:#E31C79;white-space:nowrap;flex-shrink:0}
+.card{margin:16px;padding:18px 16px;background:rgba(18,18,24,0.80);border:0.5px solid rgba(255,255,255,0.07);border-radius:14px;backdrop-filter:blur(6px);}
+.tab-row{display:flex;border-bottom:1px solid rgba(255,255,255,0.09);margin-bottom:1.1rem;flex-wrap:wrap}
+.tab{padding:8px 16px;font-size:13px;color:rgba(255,255,255,0.42);cursor:pointer;border-bottom:2px solid transparent;margin-bottom:-1px;white-space:nowrap;transition:color .15s,border-color .15s}
 .tab:hover{color:rgba(255,255,255,0.7)}
 .tab.active{color:#fff;font-weight:500;border-bottom-color:#E31C79}
 .view{display:none}.view.show{display:block}
-
-/* ── WEEK PILLS ── */
 .week-tab-row{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:1rem}
-.week-tab{padding:5px 14px;font-size:12px;border-radius:20px;
-  border:0.5px solid rgba(255,255,255,0.11);color:rgba(255,255,255,0.45);
-  cursor:pointer;transition:all .15s;background:rgba(255,255,255,0.03)}
+.week-tab{padding:5px 14px;font-size:12px;border-radius:20px;border:0.5px solid rgba(255,255,255,0.11);color:rgba(255,255,255,0.45);cursor:pointer;transition:all .15s;background:rgba(255,255,255,0.03)}
 .week-tab:hover{border-color:rgba(227,28,121,0.4);color:rgba(255,255,255,0.75)}
 .week-tab.active{border-color:#E31C79;background:rgba(227,28,121,0.12);color:#E31C79;font-weight:500}
 .week-panel{display:none}.week-panel.show{display:block}
-
-/* ── PLATFORM TABS ── */
 .plat-tab-row{display:flex;border-bottom:0.5px solid rgba(255,255,255,0.08);margin-bottom:1rem}
-.plat-tab{display:flex;align-items:center;gap:6px;padding:7px 16px;font-size:12px;
-  color:rgba(255,255,255,0.38);cursor:pointer;border-bottom:2px solid transparent;
-  margin-bottom:-1px;transition:color .15s,border-color .15s}
+.plat-tab{display:flex;align-items:center;gap:6px;padding:7px 16px;font-size:12px;color:rgba(255,255,255,0.38);cursor:pointer;border-bottom:2px solid transparent;margin-bottom:-1px;transition:color .15s,border-color .15s}
 .plat-tab:hover{color:rgba(255,255,255,0.65)}
 .plat-tab.st.active{color:#34d399;border-bottom-color:#34d399;font-weight:500}
 .plat-tab.dv.active{color:#a78bfa;border-bottom-color:#a78bfa;font-weight:500}
 .plat-dot{width:7px;height:7px;border-radius:50%}
 .plat-panel{display:none}.plat-panel.show{display:block}
-
-/* ── MODULE BOX ── */
 .mod-box{background:rgba(255,255,255,0.035);border:0.5px solid rgba(255,255,255,0.07);border-radius:12px;padding:15px}
 .mod-title{font-size:14px;font-weight:600;color:#fff;margin-bottom:3px}
 .layer-badge{display:inline-block;font-size:10px;padding:2px 9px;border-radius:10px;margin-bottom:8px}
@@ -83,36 +50,17 @@ body{
 .l2{background:rgba(227,28,121,0.13);color:#f472b6}
 .l3{background:rgba(52,211,153,0.13);color:#34d399}
 .mod-obj{font-size:12px;color:rgba(255,255,255,0.5);line-height:1.55;margin-bottom:2px}
-
-/* ── SECTION LABEL ── */
-.sec-lbl{font-size:10px;font-weight:600;text-transform:uppercase;letter-spacing:.06em;
-  color:rgba(255,255,255,0.28);margin:13px 0 6px}
-
-/* ── RESOURCE ROWS (table for aligned Open links) ── */
+.sec-lbl{font-size:10px;font-weight:600;text-transform:uppercase;letter-spacing:.06em;color:rgba(255,255,255,0.28);margin:13px 0 6px}
 .res-block{display:table;border-collapse:separate;border-spacing:0 4px}
 .res-row{display:table-row}
-.res-i{display:table-cell;font-size:12px;color:rgba(255,255,255,0.35);
-  padding:6px 7px 6px 9px;vertical-align:middle;white-space:nowrap;
-  background:rgba(255,255,255,0.04);border:0.5px solid rgba(255,255,255,0.07);
-  border-right:none;border-radius:7px 0 0 7px}
-.res-t{display:table-cell;font-size:12px;color:rgba(255,255,255,0.6);
-  padding:6px 8px;vertical-align:middle;white-space:nowrap;
-  background:rgba(255,255,255,0.04);border-top:0.5px solid rgba(255,255,255,0.07);
-  border-bottom:0.5px solid rgba(255,255,255,0.07)}
-.res-a{display:table-cell;font-size:11px;color:#E31C79;text-decoration:none;
-  padding:6px 9px 6px 7px;vertical-align:middle;white-space:nowrap;
-  background:rgba(255,255,255,0.04);border:0.5px solid rgba(255,255,255,0.07);
-  border-left:none;border-radius:0 7px 7px 0}
+.res-i{display:table-cell;font-size:12px;color:rgba(255,255,255,0.35);padding:6px 7px 6px 9px;vertical-align:middle;white-space:nowrap;background:rgba(255,255,255,0.04);border:0.5px solid rgba(255,255,255,0.07);border-right:none;border-radius:7px 0 0 7px}
+.res-t{display:table-cell;font-size:12px;color:rgba(255,255,255,0.6);padding:6px 8px;vertical-align:middle;white-space:nowrap;background:rgba(255,255,255,0.04);border-top:0.5px solid rgba(255,255,255,0.07);border-bottom:0.5px solid rgba(255,255,255,0.07)}
+.res-a{display:table-cell;font-size:11px;color:#E31C79;text-decoration:none;padding:6px 9px 6px 7px;vertical-align:middle;white-space:nowrap;background:rgba(255,255,255,0.04);border:0.5px solid rgba(255,255,255,0.07);border-left:none;border-radius:0 7px 7px 0}
 .res-a:hover{color:#ff5fa3}
-
-/* ── TOPIC LIST ── */
 .topic-list{display:flex;flex-direction:column;gap:5px}
 .topic-row{display:flex;align-items:flex-start;gap:7px;font-size:12px;color:rgba(255,255,255,0.55);line-height:1.5}
 .t-dot{width:4px;height:4px;border-radius:50%;background:rgba(255,255,255,0.22);flex-shrink:0;margin-top:6px}
-
-/* ── CASE CARDS ── */
-.case-card{border:0.5px solid rgba(255,255,255,0.07);border-radius:9px;
-  padding:10px 12px;margin-bottom:5px;background:rgba(255,255,255,0.03)}
+.case-card{border:0.5px solid rgba(255,255,255,0.07);border-radius:9px;padding:10px 12px;margin-bottom:5px;background:rgba(255,255,255,0.03)}
 .case-top{display:flex;align-items:center;gap:7px;margin-bottom:4px;flex-wrap:wrap}
 .c-badge{font-size:10px;padding:2px 7px;border-radius:7px;white-space:nowrap;flex-shrink:0}
 .zd{background:rgba(227,28,121,0.12);color:#f472b6}
@@ -122,23 +70,13 @@ body{
 .case-links{display:flex;gap:8px;flex-wrap:wrap}
 .case-link{font-size:11px;color:#E31C79;text-decoration:none}
 .case-link:hover{color:#ff5fa3}
-
-/* ── MILESTONE ── */
-.ms-box{background:rgba(227,28,121,0.07);border:0.5px solid rgba(227,28,121,0.28);
-  border-radius:8px;padding:10px 12px;margin-top:12px}
+.ms-box{background:rgba(227,28,121,0.07);border:0.5px solid rgba(227,28,121,0.28);border-radius:8px;padding:10px 12px;margin-top:12px}
 .ms-title{font-size:11px;font-weight:600;color:#E31C79;margin-bottom:4px}
 .ms-text{font-size:12px;color:rgba(255,255,255,0.5);margin-bottom:6px;line-height:1.5}
 .ms-item{display:flex;align-items:flex-start;gap:6px;font-size:11px;color:rgba(255,255,255,0.55);margin-bottom:3px}
 .ms-check{color:#E31C79;flex-shrink:0}
-
-/* ── QUIZ BUTTON ── */
-.quiz-btn{margin-top:12px;width:100%;padding:8px 12px;font-size:12px;
-  border:0.5px solid rgba(255,255,255,0.13);border-radius:8px;
-  background:rgba(255,255,255,0.04);color:rgba(255,255,255,0.8);cursor:pointer;
-  transition:background .15s,border-color .15s}
+.quiz-btn{margin-top:12px;width:100%;padding:8px 12px;font-size:12px;border:0.5px solid rgba(255,255,255,0.13);border-radius:8px;background:rgba(255,255,255,0.04);color:rgba(255,255,255,0.8);cursor:pointer;transition:background .15s,border-color .15s}
 .quiz-btn:hover{background:rgba(227,28,121,0.1);border-color:rgba(227,28,121,0.35);color:#fff}
-
-/* ── SCORECARD ── */
 .sc-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:1.1rem}
 .sc-sum{background:rgba(255,255,255,0.04);border:0.5px solid rgba(255,255,255,0.07);border-radius:12px;padding:12px 14px}
 .sc-lbl{font-size:10px;text-transform:uppercase;letter-spacing:.05em;color:rgba(255,255,255,0.35);margin-bottom:4px}
@@ -147,8 +85,7 @@ body{
 .pbar{height:3px;border-radius:2px;background:rgba(255,255,255,0.09);margin-top:8px;overflow:hidden}
 .pbar-fill{height:100%;border-radius:2px;background:#E31C79;transition:width .4s}
 .sc-table{width:100%;border-collapse:collapse;font-size:12px}
-.sc-table th{font-size:10px;text-transform:uppercase;letter-spacing:.04em;color:rgba(255,255,255,0.3);
-  padding:6px 8px;text-align:left;border-bottom:0.5px solid rgba(255,255,255,0.07)}
+.sc-table th{font-size:10px;text-transform:uppercase;letter-spacing:.04em;color:rgba(255,255,255,0.3);padding:6px 8px;text-align:left;border-bottom:0.5px solid rgba(255,255,255,0.07)}
 .sc-table td{padding:7px 8px;border-bottom:0.5px solid rgba(255,255,255,0.05);color:rgba(255,255,255,0.5);vertical-align:middle}
 .sc-table tr:last-child td{border-bottom:none}
 .sk-name{color:#fff!important;font-weight:500}
@@ -160,12 +97,8 @@ body{
 .b-dev{background:rgba(227,28,121,0.1);color:#f472b6}
 .b-comp{background:rgba(52,211,153,0.1);color:#34d399}
 .b-exp{background:rgba(227,28,121,0.18);color:#E31C79}
-
-/* ── QUIZ ── */
 .qm-list{display:flex;flex-direction:column;gap:7px}
-.qm-item{display:flex;align-items:center;gap:11px;padding:12px 13px;
-  border:0.5px solid rgba(255,255,255,0.08);border-radius:11px;cursor:pointer;
-  background:rgba(255,255,255,0.03);transition:border-color .15s}
+.qm-item{display:flex;align-items:center;gap:11px;padding:12px 13px;border:0.5px solid rgba(255,255,255,0.08);border-radius:11px;cursor:pointer;background:rgba(255,255,255,0.03);transition:border-color .15s}
 .qm-item:hover{border-color:rgba(227,28,121,0.35)}
 .qm-icon{width:30px;height:30px;border-radius:7px;display:flex;align-items:center;justify-content:center;font-size:13px;flex-shrink:0}
 .qm-info{flex:1}
@@ -175,34 +108,25 @@ body{
 .q-back{font-size:12px;color:#E31C79;background:none;border:none;cursor:pointer;padding:0;margin-bottom:12px;display:block}
 .q-text{font-size:13px;font-weight:500;color:#fff;margin-bottom:10px;line-height:1.5}
 .q-opts{display:flex;flex-direction:column;gap:6px;margin-bottom:8px}
-.q-opt{font-size:12px;padding:9px 12px;border:0.5px solid rgba(255,255,255,0.09);
-  border-radius:8px;cursor:pointer;color:rgba(255,255,255,0.62);
-  text-align:left;background:rgba(255,255,255,0.03);width:100%;transition:all .1s}
+.q-opt{font-size:12px;padding:9px 12px;border:0.5px solid rgba(255,255,255,0.09);border-radius:8px;cursor:pointer;color:rgba(255,255,255,0.62);text-align:left;background:rgba(255,255,255,0.03);width:100%;transition:all .1s}
 .q-opt:hover{border-color:rgba(255,255,255,0.2);background:rgba(255,255,255,0.06);color:#fff}
 .q-opt.ok{border-color:#34d399;background:rgba(52,211,153,0.1);color:#34d399}
 .q-opt.no{border-color:#E31C79;background:rgba(227,28,121,0.1);color:#f472b6}
-.q-exp{font-size:11px;color:rgba(255,255,255,0.5);background:rgba(255,255,255,0.04);
-  border-radius:6px;padding:8px 10px;line-height:1.5;display:none}
+.q-exp{font-size:11px;color:rgba(255,255,255,0.5);background:rgba(255,255,255,0.04);border-radius:6px;padding:8px 10px;line-height:1.5;display:none}
 .q-exp.show{display:block}
 .q-nav{display:flex;align-items:center;justify-content:space-between;margin-top:12px}
-.q-btn{font-size:12px;padding:6px 14px;border-radius:7px;border:0.5px solid rgba(255,255,255,0.11);
-  background:rgba(255,255,255,0.04);color:#fff;cursor:pointer}
+.q-btn{font-size:12px;padding:6px 14px;border-radius:7px;border:0.5px solid rgba(255,255,255,0.11);background:rgba(255,255,255,0.04);color:#fff;cursor:pointer}
 .q-btn:hover{background:rgba(255,255,255,0.08)}
 .q-btn:disabled{opacity:.25;cursor:default}
 .q-prog{font-size:11px;color:rgba(255,255,255,0.3)}
 .q-score-box{background:rgba(255,255,255,0.04);border-radius:12px;padding:24px;text-align:center}
 .q-score-num{font-size:38px;font-weight:700;color:#fff}
 .q-score-sub{font-size:13px;color:rgba(255,255,255,0.45);margin-top:4px}
-.q-retry{margin-top:14px;font-size:12px;padding:7px 18px;border-radius:8px;
-  border:0.5px solid rgba(255,255,255,0.11);background:rgba(255,255,255,0.04);color:#fff;cursor:pointer}
-
-.cs-intro{font-size:12px;color:rgba(255,255,255,0.4);margin-bottom:14px;line-height:1.5}
-.cs-group-hdr{font-size:12px;font-weight:600;color:#fff;padding:8px 12px;background:rgba(227,28,121,0.1);border:0.5px solid rgba(227,28,121,0.22);border-radius:8px;margin:18px 0 8px;display:flex;align-items:center;gap:8px}
-.cs-group-hdr:first-child{margin-top:0}
-.cs-group-icon{font-size:14px}
+.q-retry{margin-top:14px;font-size:12px;padding:7px 18px;border-radius:8px;border:0.5px solid rgba(255,255,255,0.11);background:rgba(255,255,255,0.04);color:#fff;cursor:pointer}
+.cs-group{margin-bottom:18px}
+.cs-group-title{font-size:12px;font-weight:600;color:#E31C79;margin-bottom:8px;padding-bottom:5px;border-bottom:0.5px solid rgba(227,28,121,0.2)}
 </style>
 
-<!-- HEADER -->
 <div class="mi-header">
   <div class="mi-logo">
     <span class="mi-wordmark">MOVABLE <span class="mi-ink-block">INK</span></span>
@@ -210,15 +134,13 @@ body{
   <div class="mi-sep"></div>
   <div>
     <div class="mi-prog-title">Technical Support — New Hire Training Program</div>
-    <div class="mi-prog-sub">8-week onboarding · Studio &amp; Da Vinci · Built from live Notion, Guru, Zendesk &amp; Slack</div>
+    <div class="mi-prog-sub">14-week onboarding · Studio &amp; Da Vinci · Built from live Notion, Guru, Zendesk &amp; Slack</div>
   </div>
   <div class="mi-pill">Internal use only</div>
 </div>
 
-<!-- MAIN CARD -->
 <div class="card">
 
-<!-- TOP TABS -->
 <div class="tab-row">
   <div class="tab active" onclick="switchMain('schedule',this)">Training schedule</div>
   <div class="tab" onclick="switchMain('scorecard',this)">Progress scorecard</div>
@@ -226,18 +148,11 @@ body{
   <div class="tab" onclick="switchMain('cases',this)">Case Studies</div>
 </div>
 
-<!-- SCHEDULE -->
 <div class="view show" id="view-schedule">
   <div class="week-tab-row" id="sch-week-tabs"></div>
   <div id="sch-week-panels"></div>
 </div>
 
-<!-- CASE STUDIES -->
-<div class="view" id="view-cases">
-  <div id="cs-content"></div>
-</div>
-
-<!-- SCORECARD -->
 <div class="view" id="view-scorecard">
   <div class="sc-grid">
     <div class="sc-sum">
@@ -258,7 +173,6 @@ body{
   <div style="margin-top:10px;font-size:11px;color:rgba(255,255,255,0.28)">Click stars to score 1–5 per skill. Target ≥3 by week 4, ≥4 by week 8.</div>
 </div>
 
-<!-- QUIZZES -->
 <div class="view" id="view-quizzes">
   <div id="qz-list-view">
     <div class="week-tab-row" id="qz-week-tabs"></div>
@@ -270,21 +184,22 @@ body{
   </div>
 </div>
 
-</div><!-- .card -->
+<div class="view" id="view-cases">
+  <div id="cs-content"></div>
+</div>
+
+</div>
 
 <script>
-// ─────────────────────────────────────────────
-// DATA
-// ─────────────────────────────────────────────
 const weeks=[
   {
-    id:'w12',lbl:'Weeks 1–2',
+    id:'w12',lbl:'Weeks 1-2',
     st:{
       title:'Layer 1: Understand — Studio',layer:'l1',mode:'Learn',
       obj:'Get oriented with Studio. Watch the WorkRamp library, understand the ecosystem, and learn Studio user access, roles, and invite workflows.',
       res:[
         {i:'▶',t:'Studio platform library — WorkRamp',u:'https://movableink.app.workramp.com/libraries/0198d2ff-96fe-7860-bb21-134401b9587c/content'},
-        {i:'📄',t:'User Management — Notion',u:'https://app.notion.com/p/20ef4102e3598045991cc94c545a4d98'},
+        {i:'📄',t:'User Management — Notion',u:'https://app.notion.com/p/41bf4102e35980b5b428dd4bf52a7871'},
         {i:'📄',t:'SSO setup and debugging — Notion',u:'https://app.notion.com/p/caf0f48875124b398136291d4239fc18'},
       ],
       topics:[
@@ -301,10 +216,10 @@ const weeks=[
     },
     dv:{
       title:'Da Vinci Foundations',layer:'l1',mode:'Learn',
-      obj:'Get grounded in Da Vinci before touching tickets. Watch the WorkRamp overview, understand the Org→Account→User hierarchy, and review simple real examples of access and setup requests.',
+      obj:'Get grounded in Da Vinci before touching tickets. Watch the WorkRamp overview, understand the Org/Account/User hierarchy, and review simple real examples of access and setup requests.',
       res:[
         {i:'▶',t:'Da Vinci platform overview — WorkRamp',u:'https://movableink.app.workramp.com/series_assignments/01a086ec-4e4a-789f-9a09-af6be5374c8e'},
-        {i:'📄',t:'User Management — Notion',u:'https://app.notion.com/p/20ef4102e3598045991cc94c545a4d98'},
+        {i:'📄',t:'User Management — Notion',u:'https://app.notion.com/p/41bf4102e35980b5b428dd4bf52a7871'},
         {i:'📄',t:'SSO setup and debugging — Notion',u:'https://app.notion.com/p/caf0f48875124b398136291d4239fc18'},
         {i:'🔗',t:'Getting started: Org, Account and user access — DV Help Center',u:'https://davinci.support.movableink.com/hc/en-us/articles/29004275319575'},
         {i:'🔗',t:'Invite new users and assign roles — DV Help Center',u:'https://davinci.support.movableink.com/hc/en-us/articles/29004482362007'},
@@ -318,12 +233,16 @@ const weeks=[
         'Third-party user management: vendor org vs client org separation',
       ],
       ms:'Foundation checkpoint: Can explain the DV org hierarchy, recognise a basic access request, and knows where to look before asking for help.',
-      msItems:['Quiz score ≥80% on Login & User Access','Can walk through DV SSO setup end-to-end','Handles a simulated DV user access ticket independently'],
-      cases:[],qid:'login_dv'
+      msItems:['Quiz score >= 80% on Login and User Access','Can walk through DV SSO setup end-to-end','Handles a simulated DV user access ticket independently'],
+      cases:[
+        {type:'zd',badge:'ZD #355987',title:'Chewy — successful SSL cert installation (simple example)',body:'A clean, resolved cert installation ticket. Read this to understand what a standard cert install looks like from start to finish — the request, the back-and-forth, and what a successful close looks like.',zdUrl:'https://movableink.zendesk.com/agent/tickets/355987'},
+        {type:'zd',badge:'Okta #8930',title:'Successful Okta access request — new user granted DV access',body:'A routine Okta access request processed without issues. Learn: what a well-formed access request looks like, how quickly it should be actioned, and what the approval flow looks like end-to-end.',zdUrl:'https://movableink.at.okta.com/next/requests/8930'},
+        {type:'zd',badge:'Okta #8926',title:'Successful Okta request — company name / org setting change',body:'A simple org name or company setting change processed via Okta. Learn: how name change and org config requests come in, what information is needed, and what a clean resolution looks like.',zdUrl:'https://movableink.at.okta.com/next/requests/8926'},
+      ],qid:'login_dv'
     }
   },
   {
-    id:'w34',lbl:'Weeks 3–4',
+    id:'w34',lbl:'Weeks 3-4',
     st:{
       title:'Layer 1: Understand (deeper) — Studio',layer:'l1',mode:'Learn',
       obj:'Deepen Studio knowledge — how content renders, what data sources do, and how Auth0 domain matching works. Start shadowing live Studio tickets.',
@@ -340,10 +259,10 @@ const weeks=[
         'Dynamic vs static content — personalization generated at engagement time',
         'Common Studio issues: creative not rendering, data missing, fallback triggered',
         'Troubleshooting framework: T.R.A.C.E. (Understand → Reproduce → Analyze → Confirm → Explain)',
-        'Shadow 3–5 live Studio tickets with a mentor',
+        'Shadow 3-5 live Studio tickets with a mentor',
       ],
       ms:'By end of week 4 (Studio): Can add a subdomain to Auth0, investigate a rendering issue using T.R.A.C.E., and write a clear client-facing response.',
-      msItems:['Can add a subdomain to Auth0 without help','Scores ≥3/5 on Studio knowledge in scorecard','Handles 2 supervised Studio tickets'],
+      msItems:['Can add a subdomain to Auth0 without help','Scores >= 3/5 on Studio knowledge in scorecard','Handles 2 supervised Studio tickets'],
       cases:[],qid:'studio'
     },
     dv:{
@@ -352,7 +271,8 @@ const weeks=[
       res:[
         {i:'▶',t:'Da Vinci platform overview — WorkRamp (revisit)',u:'https://movableink.app.workramp.com/series_assignments/01a086ec-4e4a-789f-9a09-af6be5374c8e'},
         {i:'📄',t:'Adding Subdomains in Auth0 — Notion',u:'https://app.notion.com/p/7b736a9373964301a30a314de6d3e45d'},
-        {i:'📄',t:'Da Vinci Internal User Management — Notion',u:'https://app.notion.com/p/196f4102e35980e89915f170ccbd78b6'},
+        {i:'📄',t:'Da Vinci External User Management — Notion',u:'https://app.notion.com/p/0e31b062156f40d3aa56b164f3c36777'},
+        {i:'📄',t:'Studio Internal Role Reviews and RBAC — Notion',u:'https://app.notion.com/p/2e1f4102e35980878fe9f33e78921edb'},
         {i:'🔗',t:'Da Vinci: Getting started — Org, Account and user access',u:'https://davinci.support.movableink.com/hc/en-us/articles/29004275319575-Getting-started-managing-Organization-Account-and-user-access'},
         {i:'🔗',t:'Da Vinci: Invite new users and assign roles',u:'https://davinci.support.movableink.com/hc/en-us/articles/29004482362007-Invite-new-users-to-your-Organization-and-assign-roles'},
         {i:'🔗',t:'Da Vinci: Invite new users — role definitions deep dive',u:'https://davinci.support.movableink.com/hc/en-us/articles/29004482362007-Invite-new-users-to-your-Organization-and-assign-roles#h_01KW013Y2GM2DGXKVGZKYRQ7QN'},
@@ -364,15 +284,15 @@ const weeks=[
         'Decisioning behavior: why a contact received experience X over Y',
         'Common DV issues: campaign config errors, missing recs, data integration',
         'T.R.A.C.E. applied to DV — what logs and config to check first',
-        'Shadow 3–5 live Da Vinci tickets with a mentor',
+        'Shadow 3-5 live Da Vinci tickets with a mentor',
       ],
       ms:'By end of week 4 (Da Vinci): Understands DV campaign structure, can investigate a basic decisioning question, and knows where to look for config issues.',
-      msItems:['Scores ≥3/5 on Da Vinci knowledge in scorecard','Handles 2 supervised DV tickets','Explains template tag / content block relationship correctly'],
+      msItems:['Scores >= 3/5 on Da Vinci knowledge in scorecard','Handles 2 supervised DV tickets','Explains template tag and content block relationship correctly'],
       cases:[],qid:'dv_deep'
     }
   },
   {
-    id:'w56',lbl:'Weeks 5–6',
+    id:'w56',lbl:'Weeks 5-6',
     st:{
       title:'Layer 2: Troubleshoot — Studio',layer:'l2',mode:'Practice → Shadow',
       obj:'Apply Studio knowledge to real past tickets. Investigate each case, understand what happened, and practice writing client-facing responses and escalation packages.',
@@ -387,18 +307,22 @@ const weeks=[
         'Ticket quality: symptoms vs root cause, asking the right questions',
         'Writing a complete escalation package for Studio issues',
         'Customer communication: technical clarity and setting expectations',
-        'Handle 3–5 live Studio tickets independently with mentor review',
+        'Handle 3-5 live Studio tickets independently with mentor review',
       ],
       ms:'By end of week 6 (Studio): Independently investigates Studio rendering or data issues, writes clear client responses, and knows when to escalate vs resolve.',
-      msItems:['Handles 3 live Studio tickets with mentor review','Correctly writes a Studio escalation package','Scores ≥4/5 on Studio knowledge'],
-      cases:[],
+      msItems:['Handles 3 live Studio tickets with mentor review','Correctly writes a Studio escalation package','Scores >= 4/5 on Studio knowledge'],
+      cases:[
+        {type:'zd',badge:'ZD #352902',title:'Gap Inc — emergency password reset for all Studio/DV users',body:'Gap flagged a security compromise and asked MI to wipe all passwords. Learn: what MI can/cannot do for bulk resets, how to scope a security-related access request, and how to coordinate with InfoSec.',zdUrl:'https://movableink.zendesk.com/agent/tickets/352902'},
+        {type:'zd',badge:'ZD #353941',title:'Paysafe — user locked out after 2FA reset, authenticator code always invalid',body:'User switched phones (Android to iPhone) and could not log in after multiple 2FA resets. Both authenticators returned invalid code. Learn: how to investigate persistent 2FA failures and when to involve Engineering.',zdUrl:'https://movableink.zendesk.com/agent/tickets/353941'},
+        {type:'zd',badge:'ZD #338254',title:'Currys — DV access request for existing Studio user',body:'Client requested DV access for a user who already had Studio access. Classic pattern: client assumes Studio access = DV access. Learn: that the two platforms are entirely separate.',zdUrl:'https://movableink.zendesk.com/agent/tickets/338254'},
+      ],
       qid:'studio_adv'
     },
     dv:{
       title:'Layer 2: Troubleshoot — Da Vinci',layer:'l2',mode:'Practice → Shadow',
       obj:'Apply Da Vinci knowledge to real past tickets and Slack threads. Work through SSO setups, cert renewals, new user invite failures, and decisioning investigations.',
       res:[
-        {i:'📄',t:'Da Vinci Internal User Management — Notion',u:'https://app.notion.com/p/196f4102e35980e89915f170ccbd78b6'},
+        {i:'📄',t:'Da Vinci External User Management — Notion',u:'https://app.notion.com/p/0e31b062156f40d3aa56b164f3c36777'},
         {i:'🔗',t:'Da Vinci: Getting started — Org, Account and user access',u:'https://davinci.support.movableink.com/hc/en-us/articles/29004275319575-Getting-started-managing-Organization-Account-and-user-access'},
         {i:'🔗',t:'Da Vinci: Invite new users and assign roles',u:'https://davinci.support.movableink.com/hc/en-us/articles/29004482362007-Invite-new-users-to-your-Organization-and-assign-roles'},
         {i:'🔗',t:'Da Vinci: Invite new users — role definitions deep dive',u:'https://davinci.support.movableink.com/hc/en-us/articles/29004482362007-Invite-new-users-to-your-Organization-and-assign-roles#h_01KW013Y2GM2DGXKVGZKYRQ7QN'},
@@ -407,41 +331,60 @@ const weeks=[
       topics:[
         'Certificate renewals: CSR generation, signed cert submission, renewal flow',
         'DV user management: Django check → #dv-ia-usermanagement → Okta → add',
-        "Email already taken error: adding existing users to additional accounts",
+        'Email already taken error: adding existing users to additional accounts',
         'DV invite emails not delivered: investigation path and re-escalation after Eng close',
-        'Handle 3–5 live Da Vinci tickets independently with mentor review',
+        'Handle 3-5 live Da Vinci tickets independently with mentor review',
       ],
       ms:'By end of week 6 (Da Vinci): Handles DV user access requests, debugs invite failures, investigates cert issues, and explains decisioning outcomes to clients.',
       msItems:['Reviews all case study tickets and can explain each resolution','Handles 2 supervised DV tickets','Explains a cert renewal flow end-to-end'],
-      cases:[],
+      cases:[
+        {type:'zd',badge:'ZD #354602',title:'Rocket Companies — SSO setup with child accounts and XML file',body:'Client submitted an XML file instead of individual SAML fields. Parent org with 3 child accounts. Learn: how to extract SAML fields from the SSO Troubleshooter and handle non-standard submissions.',zdUrl:'https://movableink.zendesk.com/agent/tickets/354602',slackUrl:'https://ink.enterprise.slack.com/archives/C0B969VUR7A/p1787591434682279'},
+        {type:'sl',badge:'Slack — Rocket SSO live thread',title:'Nizam + Bryan Pyle: real-time SSO setup',body:'See how TS and CX collaborate to gather org structure, generate SAML fields, handle the XML edge case, and request the X509 cert in PEM/CER format.',slackUrl:'https://ink.enterprise.slack.com/archives/C0B969VUR7A/p1787591434682279'},
+        {type:'zd',badge:'ZD #355465',title:"Kohls — recurring new user 404 on DV invite",body:'Users accepted invite, set password, then landed on a 404. Learn: how to investigate Auth0 and Django, identify org vs account level issues, and push for a long-term fix.',zdUrl:'https://movableink.zendesk.com/agent/tickets/355465',slackUrl:'https://ink.enterprise.slack.com/archives/C0AQCK7S5J6/p1788354398351219'},
+        {type:'zd',badge:'ZD #352051',title:"CB2 — email already taken when inviting user to second account",body:"User had Crate access but not CB2 US or CA. Platform blocked invite with 'email already taken'. Learn: how to add existing users to additional accounts without re-inviting.",zdUrl:'https://movableink.zendesk.com/agent/tickets/352051'},
+        {type:'sl',badge:'Slack — DV invite emails not received',title:'Crate and Barrel: SC-219868 — DV invite emails not delivered',body:"Users were not receiving invite emails despite successful sends. Eng marked 'Not a Bug' but issue persisted. Learn: email delivery investigation and re-escalation after an Eng close.",slackUrl:'https://ink.enterprise.slack.com/archives/C04RPJN7HUN/p1789497794323049'},
+        {type:'zd',badge:'ZD #355489',title:"Kohls — emergency cert migration to Lets Encrypt",body:"Client migrating cert provider with hard Sept 18 deadline. Learn: emergency cert tickets, what MI can/cannot manage, and cert installation workflow.",zdUrl:'https://movableink.zendesk.com/agent/tickets/355489'},
+        {type:'zd',badge:'ZD #355010',title:'Gap Inc — SSL cert renewal, CSR to signed cert flow',body:'Eng generated 4096-bit CSR, Gap signed and returned. Learn: the full cert renewal back-and-forth and what Engineering vs TS owns.',zdUrl:'https://movableink.zendesk.com/agent/tickets/355010',slackUrl:'https://ink.enterprise.slack.com/archives/C0AQCK7S5J6/p1788390356451749'},
+        {type:'sl',badge:'Slack — Jetstar SSO login loop',title:'SSO debug: client sent the wrong SAML login URL',body:"Jetstar users stuck in a double-login/MFA loop. Client sent auth.movableink.com/login instead of their IDP URL. Learn: how to identify a wrong SAML URL and hold off on Eng escalation.",slackUrl:'https://ink.enterprise.slack.com/archives/C0AQCK7S5J6/p1788995090267219'},
+        {type:'sl',badge:'Slack — Okta access request pattern',title:'Processing routine Okta access requests',body:'Multiple Okta requests in the daily queue. Learn: what they look like, how quickly to action them, and distinguishing routine requests from those needing CXM approval.',slackUrl:'https://ink.enterprise.slack.com/archives/C0AQCK7S5J6/p1789081509110719'},
+        {type:'zd',badge:'ZD #357151',title:'PB Kids — Da Vinci campaign stuck on Syncing',body:'Campaign was stuck on Syncing despite the client trying to unlock and re-lock it. Learn: what a campaign sync failure looks like, what to check first (campaign state, audience lock status, run logs), and how to resolve or escalate.',zdUrl:'https://movableink.zendesk.com/agent/tickets/357151'},
+        {type:'zd',badge:'ZD #357137',title:'Ballard Designs — standard run failed: ValidationError incomplete content blocks',body:'Automated run alert: 2 campaigns failed with a ValidationError — contacts suppressed due to incomplete content blocks. Learn: how to read a DV run failure alert, what a ValidationError means, and how to investigate which block is incomplete.',zdUrl:'https://movableink.zendesk.com/agent/tickets/357137'},
+      ],
       qid:'dv_cases'
     }
   },
   {
-    id:'w78',lbl:'Weeks 7–8',
+    id:'w78',lbl:'Weeks 7-8',
     st:{
       title:'Layer 3: Support — Studio',layer:'l3',mode:'Investigate → Own',
       obj:'Own Studio tickets independently. Handle live queue, write full escalation packages, communicate clearly with clients, and contribute one internal doc or Guru card.',
       res:[
         {i:'📄',t:'Technical Support Master Database — Notion',u:'https://app.notion.com/p/5c88a3f0ad8f412a88cfae02e361700b'},
+        {i:'📄',t:'Technical Support Boundaries — Notion',u:'https://app.notion.com/p/d7696059e31542ae8932192a9ce30953'},
+        {i:'📄',t:'Tech Support SLAs — Notion',u:'https://app.notion.com/p/2a1f4102e359807f8bffea3986c70e09'},
         {i:'🔗',t:'Movable Ink Learning Hub — continued education',u:'https://learning.movableink.com'},
       ],
       topics:[
         'Own Studio ticket queue — handle independently with mentor spot-checks',
         'Write complete escalation packages (issue + impact + steps + evidence + root cause)',
         'Customer communication: technical clarity, tone, and expectation setting',
+        'Understanding TS boundaries: what is in scope vs out of scope for Studio',
+        'SLA awareness: response time targets, escalation triggers, priority levels',
         'Documentation: contribute one Notion or Guru card on a Studio topic',
         'Final Studio scenario: preview vs production discrepancy end-to-end',
       ],
       ms:'By end of week 8 (Studio): Handles normal Studio tickets solo, writes complete escalation packages, and has contributed one internal Studio doc.',
-      msItems:['Handles Studio ticket queue independently','Quiz avg ≥80% on Studio modules','Submitted one Studio Notion or Guru card'],
+      msItems:['Handles Studio ticket queue independently','Quiz avg >= 80% on Studio modules','Submitted one Studio Notion or Guru card'],
       cases:[],qid:'final'
     },
     dv:{
       title:'Layer 3: Support — Da Vinci',layer:'l3',mode:'Investigate → Own',
-      obj:'Own Da Vinci tickets independently. Handle live queue, write complete escalation packages, and contribute one internal Da Vinci doc or Guru card.',
+      obj:'Own Da Vinci tickets independently. Handle live queue, write complete escalation packages, understand TS boundaries, and contribute one internal Da Vinci doc or Guru card.',
       res:[
         {i:'📄',t:'Technical Support Master Database — Notion',u:'https://app.notion.com/p/5c88a3f0ad8f412a88cfae02e361700b'},
+        {i:'📄',t:'Technical Support Boundaries — Notion',u:'https://app.notion.com/p/d7696059e31542ae8932192a9ce30953'},
+        {i:'📄',t:'Tech Support SLAs — Notion',u:'https://app.notion.com/p/2a1f4102e359807f8bffea3986c70e09'},
+        {i:'📄',t:'Da Vinci AI Features — IP and Domain Whitelisting Guide — Notion',u:'https://app.notion.com/p/407f4102e35981c4bd51dd74e395785e'},
         {i:'📄',t:'CX Da Vinci Masters Resources FAQ — Guru',u:'https://app.getguru.com/card/TBqeAx5c/CX-Da-Vinci-Masters-Resources-FAQ'},
         {i:'🔗',t:'Movable Ink Learning Hub — continued education',u:'https://learning.movableink.com'},
       ],
@@ -449,90 +392,91 @@ const weeks=[
         'Own DV ticket queue — handle independently with mentor spot-checks',
         'Write complete DV escalation packages (issue + impact + steps + evidence + root cause)',
         'Customer communication for DV: explaining decisioning outcomes clearly',
+        'Understanding TS scope and boundaries for Da Vinci',
+        'SLA targets, priority levels, and when to escalate immediately',
+        'Da Vinci AI features and IP/domain whitelisting — common client config issue',
         'Documentation: contribute one Notion or Guru card on a DV topic',
         'Final DV scenario: full end-to-end SSO + user access + campaign issue',
         'Scorecard review with manager: identify gaps for Q2 development',
       ],
       ms:'By end of week 8 (Da Vinci): Handles normal DV tickets solo, explains decisioning outcomes to clients, and has contributed one internal DV doc.',
-      msItems:['Overall scorecard ≥70% readiness','Quiz avg ≥80% across all modules','Submitted one DV Notion or Guru card','Passes final end-to-end scenario assessment'],
+      msItems:['Overall scorecard >= 70% readiness','Quiz avg >= 80% across all modules','Submitted one DV Notion or Guru card','Passes final end-to-end scenario assessment'],
       cases:[],qid:'final'
     }
-  }
-
-  ,{
+  },
+  {
     id:'w910',lbl:'Weeks 9-10',
     st:{
-      title:'Layer 2: Platform Deep Dive — Studio',layer:'l2',mode:'Practice -> Shadow',
-      obj:'Understand how Studio campaigns are built, the difference between OOTB apps and Custom apps, and how to identify which type you are looking at when investigating a client ticket.',
+      title:'Studio Advanced — App Types and Campaign Creation',layer:'l2',mode:'Investigate → Own',
+      obj:'Understand the difference between OOTB apps and custom apps in Studio, learn how to create a Studio campaign from scratch, and know the correct escalation path for each app type.',
       res:[
         {i:'📄',t:'How to Tell a Custom App vs an OOTB App Apart — Notion',u:'https://app.notion.com/p/f000eaccf56b465b80b93da137e46ba6'},
         {i:'📄',t:'Anatomy of a Studio App — Notion',u:'https://app.notion.com/p/da42fac831be41a2933192ad27371feb'},
-        {i:'📄',t:'Create Apps in Studio Campaign Blocks — Notion',u:'https://app.notion.com/p/14af4102e3598026b6d2efdd15e06b1b'},
-        {i:'🔗',t:'Movable Ink Learning Hub — Studio campaigns',u:'https://learning.movableink.com'},
+        {i:'🔗',t:'Studio platform library — WorkRamp (advanced modules)',u:'https://movableink.app.workramp.com/libraries/0198d2ff-96fe-7860-bb21-134401b9587c/content'},
       ],
       topics:[
-        'What an Out-of-the-Box (OOTB) app is — found in App Gallery, initializes as studioXXXX.A()',
-        'What a Custom App is — built by Solutions Dev, initializes as var app = new AppName()',
-        'What a Custom Build is — OOTB app embellished by MCS with Custom Properties, Custom Tools, or Javascript',
-        'How to identify app type from the Javascript panel in Studio Designer',
-        'Using the app Timeline (Creative Settings > App Details > Open Timeline) to see custom property history',
-        'Which escalation path applies: Custom Apps go to Solutions Dev, OOTB issues go to TS or Engineering',
+        'What is an out-of-the-box (OOTB) Studio app vs a custom app vs a custom build',
+        'How to identify app type: JavaScript panel — var app = new AppName() vs studioXXXX.A()',
+        'Using the app Timeline to see when custom properties were added',
+        'How to create a Studio campaign from scratch: data source → app → creative → test',
+        'OOTB escalation path: TS and Engineering handle',
+        'Custom App escalation path: Solutions Development team handles',
+        'Telling clients the difference in support scope for each app type',
       ],
-      ms:'By end of week 10 (Studio): Can open any Studio app, identify whether it is OOTB, Custom Build, or Custom App, and route the issue to the correct team.',
-      msItems:['Identifies app type from the Javascript panel correctly','Knows which escalation path applies to each type','Handles a simulated Studio app investigation ticket independently'],
+      ms:'By end of week 10 (Studio): Can identify any app type on sight, explain the support boundary to a client, and create a basic Studio campaign independently.',
+      msItems:['Identifies OOTB vs custom app correctly on 3 examples','Can create a Studio campaign from scratch','Knows correct escalation path for each app type'],
       cases:[],qid:'studio_apps'
     },
     dv:{
-      title:'Layer 2: Platform Deep Dive — Da Vinci',layer:'l2',mode:'Practice -> Shadow',
-      obj:'Learn how Da Vinci campaigns and creatives are built and how they work together. Understand Templates, Content Blocks, and Creatives and how to investigate issues at each layer.',
+      title:'Da Vinci Advanced — Campaigns and Creatives',layer:'l2',mode:'Investigate → Own',
+      obj:'Learn how to create a Da Vinci campaign and creative from scratch, understand content block structure, and troubleshoot decisioning behavior at the content level.',
       res:[
-        {i:'📄',t:'Campaign Setup — Notion (TS Master DB)',u:'https://app.notion.com/p/20bf4102e35980a7972cef49a338ba52'},
-        {i:'📄',t:'How Campaigns and Creatives Work Together in Da Vinci — Notion',u:'https://app.notion.com/p/16ff4102e3598028a7bacecec86c650e'},
         {i:'📄',t:'Getting Started with Campaigns in Da Vinci — Notion',u:'https://app.notion.com/p/1caf4102e359805ba548f0e95e363ab6'},
-        {i:'🔗',t:'DV Campaigns Guru — Campaign fields and content blocks',u:'https://app.getguru.com/folders/cg4rgGbi/DV-Campaigns?activeCard=d70a612d-5105-4e14-8d9c-185385f93396'},
-        {i:'🔗',t:'Learning Hub — How Campaigns and Creatives Work Together',u:'https://learning.movableink.com/integrating-campaigns-and-creatives'},
+        {i:'📄',t:'How Campaigns and Creatives Work Together in Da Vinci — Notion',u:'https://app.notion.com/p/16ff4102e3598028a7bacecec86c650e'},
+        {i:'📄',t:'Da Vinci Editor (Full Editor Early Access) — Notion',u:'https://app.notion.com/p/1a8f4102e359801e8109d24ae425a6dc'},
+        {i:'▶',t:'Da Vinci platform overview — WorkRamp (advanced)',u:'https://movableink.app.workramp.com/series_assignments/01a086ec-4e4a-789f-9a09-af6be5374c8e'},
       ],
       topics:[
         'The four building blocks: Campaign, Template, Content Block, Creative',
-        'Static vs dynamic Content Blocks — static shows same content to all, dynamic lets Da Vinci choose',
-        'How to create a Da Vinci campaign: Create Campaign > name > select Template > assign Creatives > set rules > proof > send',
-        'How to create a Da Vinci creative: upload assets > assign to Content Block types > set eligibility rules',
-        'The setup sequence: Template > Creative library > Campaign > Run model > Analyze',
-        'Campaign troubleshooting: stuck Syncing state, ValidationError for incomplete content blocks',
+        'How to create a DV campaign: setup → audience → content blocks → test → launch',
+        'How to create a DV creative: upload assets, set eligibility rules, reuse limits',
+        'Static vs dynamic content blocks — when to use each',
+        'How Da Vinci and the ESP work together: sync → recommendations → assembly → performance feedback',
+        'STP (Send-Time Personalization) — when to use and when NOT to (under 10k contacts)',
+        'Da Vinci Full Editor (Early Access) — what it is and how it changes creative editing',
+        'Troubleshoot Creative Personalization and Distribution — darkops channel investigation',
       ],
-      ms:'By end of week 10 (Da Vinci): Understands the full campaign and creative setup flow, can explain why Campaigns and Creatives are separate, and can investigate a campaign config issue.',
-      msItems:['Can explain the role of each building block','Can walk through campaign setup sequence','Investigates a simulated campaign config issue to the correct layer'],
+      ms:'By end of week 10 (Da Vinci): Can create a basic DV campaign and creative, explain how the decisioning engine uses content blocks, and investigate a creative personalization failure.',
+      msItems:['Creates a DV campaign and creative independently in a test org','Explains STP use cases and limitations correctly','Investigates a creative distribution failure using the darkops investigation guide'],
       cases:[],qid:'dv_platform'
     }
-  },{
+  },
+  {
     id:'w1112',lbl:'Weeks 11-12',
     st:{
-      title:'Layer 3: Data Sources and Integrations — Studio',layer:'l2',mode:'Practice',
-      obj:'Learn how Studio pulls data into campaigns through different integration types. Understand how to set up a new data source, debug one that is broken, and identify which integration type a client is using.',
+      title:'Studio — Data Sources and Integrations',layer:'l2',mode:'Investigate → Own',
+      obj:'Learn how Studio data sources and integrations work, how to debug a broken data source, and what CDAPI and behavioral scripts do.',
       res:[
         {i:'📄',t:'Data Integrations — Notion (TS Master Reference)',u:'https://app.notion.com/p/202f4102e359800dae43ebf7df3f71ea'},
         {i:'📄',t:'Data Source Debugging — Notion (TS Master Reference)',u:'https://app.notion.com/p/550ae7734bb0417f84649ffb87703f4b'},
-        {i:'📄',t:'CDAPI — Customer Data API — Notion (TS Master DB)',u:'https://app.notion.com/p/a4676b70b9f742f39f5d970fd437887a'},
+        {i:'📄',t:'CDAPI — Customer Data API — Notion',u:'https://app.notion.com/p/a4676b70b9f742f39f5d970fd437887a'},
         {i:'📄',t:'Investigate if an API Data Source is used in Campaigns — Notion',u:'https://app.notion.com/p/ee34032d6b1a466788dc77c25170f134'},
       ],
       topics:[
-        'The four integration types: CSV files, API, Incoming Webhooks (CDAPI), Behavioral Scripts',
-        'How to create a new CSV data source: Data Sources > New Data Source > upload or configure SFTP',
-        'How to configure a file integration: Add Integration > select partner or custom > configure settings',
-        'API data sources: how Studio fetches from a client API, polling frequency, authentication',
-        'CDAPI: how event-based behavioral data flows in from CDPs and internal systems',
-        'Behavioral scripts: Studio Behavioral and Signal scripts that capture on-site behavior',
-        'How to debug a broken data source: check cache, use API Response Preview in the data source UI',
-        'How to investigate which campaigns are hitting a specific API data source',
-        'Common data source issues: stale cache, authentication errors, field mapping mismatches',
+        'All Studio integration types: CSV, API, webhooks, behavioral scripts',
+        'How to debug a broken data source: cache issues, API response preview, troubleshooting steps',
+        'CDAPI — Customer Data API: how event-based behavioral data flows into Studio from CDPs',
+        'How to check which campaigns are hitting a specific API data source',
+        'Partner integrations — how a generated data source connects to an existing partner',
+        'Common data source failure patterns and how to distinguish integration issues from Studio bugs',
       ],
-      ms:'By end of week 12 (Studio): Can identify which integration type a client is using, set up a new data source, debug a broken one, and correctly escalate data source issues.',
-      msItems:['Can explain the difference between CSV, API, CDAPI and behavioral script integrations','Can walk through the data source debugging process end-to-end','Knows when to escalate a data source issue vs resolve it in TS'],
+      ms:'By end of week 12 (Studio): Can debug any Studio data source failure, identify the integration type, and correctly route to TS or Solutions Dev based on the root cause.',
+      msItems:['Debugs a broken API data source without help','Identifies integration type from data source config','Knows when to involve Solutions Dev for data issues'],
       cases:[],qid:'studio_datasources'
     },
     dv:{
-      title:'Layer 3: Import Jobs and Audiences — Da Vinci',layer:'l2',mode:'Practice',
-      obj:'Learn how data gets into Da Vinci through import jobs and how audiences are built and managed. Understand job types, processing timelines, and how to investigate audience discrepancies.',
+      title:'Da Vinci — Import Jobs and Audiences',layer:'l2',mode:'Investigate → Own',
+      obj:'Learn how Da Vinci imports data, how audiences are built and filtered, and how to troubleshoot data not reaching contacts.',
       res:[
         {i:'📄',t:'Jobs — Notion (TS Master Reference)',u:'https://app.notion.com/p/1faf4102e3598066b16cc618cccb831b'},
         {i:'📄',t:'Audiences — Notion (TS Master Reference)',u:'https://app.notion.com/p/414f4102e359800b8448c87e958547a4'},
@@ -540,21 +484,106 @@ const weeks=[
         {i:'📄',t:'Audience Splits — Notion (TS Master Reference)',u:'https://app.notion.com/p/20cf4102e35980e8a76ef040567cc8ba'},
       ],
       topics:[
-        'Two job types: Event data (behavioral, conversion) vs Non-event data (contact data, product data)',
-        'How to create an import job: Data > Import Jobs > select event or non-event > configure one-time or recurring',
-        'Processing SLOs: event import jobs should process within 10 minutes; non-event varies by cron frequency',
-        'How to investigate an import job delay or failure: check job status, processing time delta, data size',
-        'How conversion data gets back to Da Vinci after a send: file match by contact ID, job runs, 24hr processing',
-        'Audience Filters: narrow eligibility at campaign or creative level, evaluated before Da Vinci decisioning',
-        'Audience Splits: give different experiences to different groups within the same campaign send',
-        'Filters vs Splits: filters for eligibility rules, splits for experience differentiation',
-        'How to create a seed audience and configure a filter or segment audience in Audience Builder',
-        'Common audience issues: count discrepancies between DV and ESP, audience not updating after data refresh',
+        'How import jobs bring data into Da Vinci: running order, tagging timing',
+        'Event data vs non-event data import jobs: one-time vs recurring',
+        'Job processing SLOs: event jobs under 10 mins, contact/product data cron cadence',
+        'Audience filters: how filters control eligibility at campaign and creative level',
+        'Audience splits: giving different experiences within the same campaign',
+        'How Da Vinci turns contact data into live audiences — the full pipeline',
+        'Debugging audience size issues: filters too restrictive, data not loaded, suppression rules',
       ],
-      ms:'By end of week 12 (Da Vinci): Can explain both job types, create an import job, investigate a processing delay, and understand all three audience types and when each is used.',
-      msItems:['Can explain event vs non-event import jobs and their SLOs','Can walk through audience filter vs split decision for a given scenario','Investigates a simulated audience count discrepancy ticket end-to-end'],
+      ms:'By end of week 12 (Da Vinci): Can diagnose a data import issue, explain why an audience is smaller than expected, and correctly differentiate split vs filter behavior.',
+      msItems:['Traces a data import failure through job logs','Explains audience filter vs split to a client','Diagnoses an unexpected audience size without help'],
       cases:[],qid:'dv_importjobs'
     }
+  },
+  {
+    id:'w1314',lbl:'Weeks 13-14',
+    st:{
+      title:'Team Processes — Incidents, SLAs, and Escalation Mastery',layer:'l3',mode:'Own',
+      obj:'Master the TS team operational processes: incident response, on-call duties, SLAs, Statuspage posting, and product defect logging.',
+      res:[
+        {i:'📄',t:'Technical Support On-Call Guide — Notion',u:'https://app.notion.com/p/214f4102e3598086bd6af2adbf8f65df'},
+        {i:'📄',t:'Tech Support SLAs — Notion',u:'https://app.notion.com/p/2a1f4102e359807f8bffea3986c70e09'},
+        {i:'📄',t:'Posting on Statuspage — Notion',u:'https://app.notion.com/p/b4d542a9cf8c45b3a6de92de146f01f6'},
+        {i:'📄',t:'Global Incident Response Runbook — Notion',u:'https://app.notion.com/p/1edf4102e359800691a3e034ae4d1246'},
+        {i:'📄',t:'Product Defect Logging Process — Notion',u:'https://app.notion.com/p/312f4102e3598002accaccd5bfece3b0'},
+      ],
+      topics:[
+        'On-call responsibilities: what the on-call TS engineer owns during their rotation',
+        'SLA levels: response time targets, escalation triggers, breach prevention',
+        'When and how to post on Statuspage: who can post, what to say, timing rules',
+        'Global incident response: P0/P1 severity, stakeholder comms, runbook steps',
+        'Product defect logging: how to file a Shortcut card, required fields, severity tagging',
+        'Difference between a support escalation, a product defect, and a platform incident',
+        'How to run a mini post-mortem on a resolved incident',
+      ],
+      ms:'By end of week 14 (Studio): Can run a full incident response workflow, post a Statuspage update correctly, and file a complete product defect card in Shortcut.',
+      msItems:['Completes a practice Statuspage post exercise','Files a practice Shortcut defect card with all required fields','Passes on-call readiness check with manager'],
+      cases:[],qid:'final'
+    },
+    dv:{
+      title:'Da Vinci Advanced — Troubleshooting Creatives and Campaigns',layer:'l3',mode:'Own',
+      obj:'Master advanced DV troubleshooting: creative personalization failures, proofing issues, deployment suppressions, and the Full Editor.',
+      res:[
+        {i:'📄',t:'Troubleshoot Creative Personalization and Distribution — Notion',u:'https://app.notion.com/p/f6eb203b3c4449af95f9edc2284f5dc5'},
+        {i:'📄',t:'Proofing Issues — Notion (DV Campaigns)',u:'https://app.notion.com/p/071569d8302f4e38afceda0f2497746a'},
+        {i:'📄',t:'Deployment Level Suppressions — Notion (DV Campaigns)',u:'https://app.notion.com/p/8625e277af6a45e596f067d40c5ca2ef'},
+        {i:'📄',t:'Da Vinci Editor (Full Editor Early Access) — Notion',u:'https://app.notion.com/p/1a8f4102e359801e8109d24ae425a6dc'},
+        {i:'📄',t:'Badge Path — Da Vinci Creatives — Notion',u:'https://app.notion.com/p/319f4102e35980838fd4d379e841f34d'},
+      ],
+      topics:[
+        'Creative personalization failure investigation: the darkops channel guide step-by-step',
+        'What darkops is, when to check it, and how to read its output',
+        'Proofing issues: common reasons proofs fail or render differently than production',
+        'Deployment level suppressions: what they are, how to identify them, when to remove',
+        'Full Editor (Early Access): new editing capabilities and known limitations',
+        'Da Vinci Creatives badge path: certification milestones for TS engineers',
+        'End-to-end scenario: creative fails for 30% of contacts — full investigation flow',
+      ],
+      ms:'By end of week 14 (Da Vinci): Can investigate any creative distribution failure using darkops, explain deployment suppressions, and handle complex DV campaign troubleshooting independently.',
+      msItems:['Completes a creative distribution investigation using darkops','Identifies a deployment suppression and explains its impact to a client','Scores >= 4/5 on Da Vinci advanced troubleshooting'],
+      cases:[],qid:'dv_advanced'
+    }
+  },
+  {
+    id:'w1516',lbl:'Weeks 15-16',
+    st:{
+      title:'Incident Response — Statuspage, Slack Channels & Escalation',layer:'l3',mode:'Own',
+      obj:'Master the end-to-end incident response workflow: identifying a global incident, posting on Statuspage, updating the correct Slack channels in the right order, filing a Zendesk Problem ticket, and handing off to on-call.',
+      res:[
+        {i:'📄',t:'Posting on Statuspage — Notion',u:'https://app.notion.com/p/b4d542a9cf8c45b3a6de92de146f01f6'},
+        {i:'📄',t:'Global Incident Response Runbook — Notion',u:'https://app.notion.com/p/1edf4102e359800691a3e034ae4d1246'},
+        {i:'📄',t:'TS Slack Channel Guide — Notion',u:'https://app.notion.com/p/201f4102e3598018ad67d4278aea748a'},
+        {i:'📄',t:'Tech Support Notification Alerts — Notion',u:'https://app.notion.com/p/245f4102e35980419c35f1e266a953cb'},
+        {i:'📄',t:'Problem + Incident Ticket Workflow — Notion',u:'https://app.notion.com/p/2be4ba354e784620bd7215037ac6e052'},
+        {i:'📄',t:'Technical Support On-Call Guide — Notion',u:'https://app.notion.com/p/214f4102e3598086bd6af2adbf8f65df'},
+      ],
+      topics:[
+        'What qualifies as a global incident vs a single-client issue — the threshold check',
+        'Step 1 — Spot the signal: multiple tickets, #tech-support-notifications, PagerDuty alert',
+        'Step 2 — Confirm in #tech-support-private: use @here and ask if others are seeing it',
+        'Step 3 — Post on Statuspage: who can post (L2+), how to write the incident message, timing rules',
+        'Step 4 — Copy Statuspage message + link into #issue-resolution',
+        'Step 5 — Notify CX Leadership in #incident-support-team with the incident link',
+        'Step 6 — Create a Zendesk Problem ticket and link all related client Incident tickets',
+        'Step 7 — Engineering escalation: post in #eng-incidents for SEV-1 platform-wide issues',
+        'Step 8 — Statuspage updates: post an update every 30 mins until resolution',
+        'Step 9 — Statuspage resolution: mark resolved, post final update, copy to #issue-resolution',
+        'Slack channel quick-reference: when to use #tech-support-private vs #incident-support-team vs #eng-incidents vs #issue-resolution',
+        'How PagerDuty integrates with Zendesk for off-hours alerting',
+        'When NOT to post on Statuspage (single-client, unconfirmed, Engineering still investigating)',
+        'Post-incident: writing the Zendesk ticket summary, Shortcut defect card if applicable',
+      ],
+      ms:'By end of week 16: Can run a full incident response drill end-to-end — from spotting the signal to resolving on Statuspage — without guidance.',
+      msItems:['Correctly sequences all 9 incident response steps from memory','Posts a practice Statuspage incident and update in the sandbox','Identifies the right Slack channel for each scenario in the channel reference quiz'],
+      cases:[
+        {type:'sl',badge:'Slack',title:'Global outage coordination — #tech-support-private thread',body:'Review how the team identified a Da Vinci-wide recommendations failure, confirmed it was global, escalated to Engineering, and posted on Statuspage — including the exact messages used at each step.',slackUrl:'https://ink.slack.com/archives/C0479LGD8LV'},
+        {type:'zd',badge:'ZD',title:'Problem ticket example — multi-client Studio login failure',body:'Study how a Zendesk Problem ticket is structured when multiple client Incident tickets are linked. Note the title format, the Statuspage link field, and how updates are communicated to clients.',zdUrl:'https://movableink.zendesk.com/agent/tickets'}
+      ],
+      qid:'incident_response'
+    },
+    dv:null
   }
 ];
 
@@ -563,168 +592,140 @@ const skillsDv=['Da Vinci product knowledge','Da Vinci troubleshooting','DV user
 const skillsShared=['Independence','Documentation'];
 
 const quizData={
-  login_studio:{title:'Studio: Login & Access Troubleshooting Quiz',qs:[
+  login_studio:{title:'Studio: Login and Access Troubleshooting Quiz',qs:[
     {q:'A user cannot log into Studio. What is the FIRST tool to check?',opts:['Auth0 User Management','Django admin users tab','Studio login troubleshooter at app.movableink.com/admin/login_troubleshooter','#dv-ia-usermanagement Slack channel'],ans:2,exp:'The Studio login troubleshooter shows whether the user exists, has accepted their invite, and is authenticated in Auth0 — always start here.'},
-    {q:"A client's Okta tile launches Studio but users see an IDP-initiated error. Root cause?",opts:['Expired X509 certificate','User not added to Studio','Movable Ink does not support IDP-initiated login flows','Auth0 connection missing Studio application'],ans:2,exp:'MI intentionally does not support IDP-initiated logins. Users must start at app.movableink.com. Okta Bookmark Apps can simulate SP-initiated login as a workaround.'},
+    {q:"A client Okta tile launches Studio but users see an IDP-initiated error. Root cause?",opts:['Expired X509 certificate','User not added to Studio','Movable Ink does not support IDP-initiated login flows','Auth0 connection missing Studio application'],ans:2,exp:'MI intentionally does not support IDP-initiated logins. Users must start at app.movableink.com.'},
     {q:'What is the one-email-per-user rule in Studio?',opts:['Each user can only receive one invite email ever','Each email address can only belong to one Studio account across all clients','Users can only be invited once per week','Studio only allows one active email domain per client'],ans:1,exp:'An email address can only belong to one Studio account. Multiple client account access requires adding them at the account level within the same org.'},
-    {q:'Which escalation path is correct for a confirmed Studio platform bug?',opts:['Route to Solutions (Jarrod Mantell)','Route to Tech Support / Engineering','Route to CXM directly','Route to Okta support'],ans:1,exp:'Confirmed bugs go to Tech Support → Engineering escalation. Solutions handles use case questions, new builds, and overlay deal support.'},
+    {q:'Which escalation path is correct for a confirmed Studio platform bug?',opts:['Route to Solutions (Jarrod Mantell)','Route to Tech Support / Engineering','Route to CXM directly','Route to Okta support'],ans:1,exp:'Confirmed bugs go to Tech Support → Engineering escalation.'},
   ]},
-  login_dv:{title:'Da Vinci: SSO & Access Troubleshooting Quiz',qs:[
+  login_dv:{title:'Da Vinci: SSO and Access Troubleshooting Quiz',qs:[
     {q:'What tool do you open FIRST when setting up a new SSO connection for a Da Vinci client?',opts:['Auth0 dashboard','SSO Troubleshooter at app.movableink.com/admin/sso_troubleshooter','Da Vinci organizations page','Zendesk ticket form'],ans:1,exp:'The SSO Troubleshooter generates the SAML fields (Entity ID, ACS URL, Login URL) the client needs before anything is created in Auth0.'},
-    {q:"A client's company is 'Stanley Morgan & Co.' Correct format for the SSO Troubleshooter?",opts:['Stanley Morgan & Co.','Stanley-Morgan-Co','stanleymorgan','StanleyMorganCo'],ans:2,exp:"Lowercase, no spaces, no special characters — must exactly match the Auth0 Connection Name. 'Stanley Morgan & Co.' → 'stanleymorgan'."},
-    {q:"A client set up SSO for Da Vinci but users logging in via Studio still hit the standard login page. What is the most likely cause?",opts:["The SSO Troubleshooter was not run so SAML fields were never generated for Studio","Da Vinci and Studio use separate Auth0 connections — SSO must be configured independently for each platform","The X509 certificate expired during setup","The Auth0 Login Experience tab was not configured"],ans:1,exp:"Da Vinci and Studio run on separate Auth0 connections. Setting up SSO for one does not carry over to the other. Each platform requires its own SAML setup in Auth0 with the correct set of applications enabled."},
+    {q:"A client company is 'Stanley Morgan and Co.' Correct format for the SSO Troubleshooter?",opts:['Stanley Morgan and Co.','Stanley-Morgan-Co','stanleymorgan','StanleyMorganCo'],ans:2,exp:"Lowercase, no spaces, no special characters. 'Stanley Morgan and Co.' becomes 'stanleymorgan'."},
+    {q:"A client set up SSO for Da Vinci but Studio users still hit the standard login page. Most likely cause?",opts:["The SSO Troubleshooter was not run so SAML fields were never generated for Studio","Da Vinci and Studio use separate Auth0 connections — SSO must be configured independently for each platform","The X509 certificate expired during setup","The Auth0 Login Experience tab was not configured"],ans:1,exp:"Da Vinci and Studio run on separate Auth0 connections. Setting up SSO for one does not carry over to the other."},
     {q:'A Merkle (vendor) user needs access to a Gap account in Da Vinci. Where do you add them?',opts:['Directly to the Gap organization','Merkle organization first, then add to the Gap account separately','Both Gap and Merkle simultaneously','Skip the org — add directly at account level'],ans:1,exp:'Vendors go into their own org (Merkle), never the client org (Gap). Then add them to the specific account(s) they need.'},
-    {q:'A client emails you saying SSO worked yesterday but today users get redirected to the standard login page. What do you check first?',opts:["Re-create the entire SSO connection in Auth0 from scratch","Check the Auth0 connection is still enabled and the X509 certificate has not expired — a cert rotation on the client IdP is a common cause of sudden SSO failures","Ask the client to clear their browser cache and try again","Check if the Okta tile was removed by the client's IT team"],ans:1,exp:"A sudden SSO failure that worked previously is almost always a certificate issue — the client's IdP cert was rotated without updating Auth0. Check Auth0 logs for the specific error, then verify the cert thumbprint. If there is a mismatch, request a fresh PEM or CER cert from the client."},
-    {q:"A Da Vinci campaign is stuck on 'Syncing' and the client has already tried unlocking and re-locking it. What is your next step?",opts:["Tell the client to wait 24 hours and it will resolve","Check the campaign's run logs for errors, confirm the audience lock state in the platform, and check if a manual sync trigger is needed — then escalate to Engineering with the campaign ID if the state does not clear","Ask the client to delete the campaign and recreate it","Reassign the ticket to the CXM"],ans:1,exp:"A stuck Syncing state after unlock/re-lock usually means the sync job failed silently. Check the campaign run logs for a related error, confirm the audience tab status, and note the campaign ID and platform ID before escalating to Engineering — they need this to investigate the job state."},
-    {q:"An automated alert fires: a Da Vinci standard run failed with 'ValidationError: contacts suppressed for incomplete content blocks'. What does this mean and what do you do?",opts:["The campaign audience is empty — ask the client to re-upload their contact list","One or more content blocks in the campaign have missing or incomplete creative content, causing those contacts to be suppressed. Identify the campaign ID, content block ID, and position from the error, then work with the client or CXM to fill the incomplete block","The run ID is invalid — re-trigger the run","The client's ESP rejected the send — contact the ESP"],ans:1,exp:"A ValidationError for incomplete content blocks means the campaign tried to run but at least one content block had no eligible creative for a large portion of contacts. The error output shows the campaign ID, position, and content block ID. Use these to locate the block in Da Vinci and identify what creative content is missing or misconfigured."},
+    {q:'SSO worked yesterday but today users get the standard login page. What do you check first?',opts:["Re-create the entire SSO connection in Auth0 from scratch","Check the Auth0 connection is still enabled and the X509 certificate has not expired — a cert rotation on the client IdP is a common cause","Ask the client to clear their browser cache and try again","Check if the Okta tile was removed"],ans:1,exp:"A sudden SSO failure that worked previously is almost always a certificate issue — the client IdP cert was rotated without updating Auth0."},
   ]},
-  studio:{title:'Wk 3–4 · Studio: Auth0 Subdomains & Rendering',qs:[
-    {q:'How does the MI platform decide whether to show the SSO button at login?',opts:["Checks browser cookies","Compares user's email domain against Auth0's registered Identity Provider domains list","Checks the Zendesk ticket for SSO confirmation","Looks up user's account in Django"],ans:1,exp:"When a user types their email, the platform compares the domain against Auth0's Identity Provider domains list. A match triggers the SSO button automatically."},
+  studio:{title:'Wk 3-4: Studio Auth0 Subdomains and Rendering',qs:[
+    {q:'How does the MI platform decide whether to show the SSO button at login?',opts:["Checks browser cookies","Compares user email domain against Auth0 registered Identity Provider domains list","Checks the Zendesk ticket for SSO confirmation","Looks up user account in Django"],ans:1,exp:"When a user types their email, the platform compares the domain against Auth0's Identity Provider domains list. A match triggers the SSO button automatically."},
     {q:'Where in Auth0 do you add additional email domains to an existing SSO connection?',opts:['Authentication → Social → Edit','Authentication → Enterprise → SAML → connection → Login Experience → Identity Provider domains','User Management → Users → Edit user','Dashboard → Applications → APIs'],ans:1,exp:'Auth0 → Authentication → Enterprise → SAML → find the client connection → Login Experience tab → add domains comma-separated → Save.'},
-    {q:'A Studio creative shows fallback instead of personalized content. What do you check first?',opts:['Resend the campaign invite','Whether the data source is populated and accessible for that specific user','Delete and re-create the creative','Contact the ESP directly'],ans:1,exp:'Fallback triggers when Studio cannot find the data. First check: is the data source connected and populated? Does the specific user have the expected data attributes?'},
-    {q:'What does T.R.A.C.E. stand for?',opts:['Track, Report, Analyze, Confirm, Escalate','Understand, Reproduce, Analyze, Confirm root cause, Explain/Escalate','Test, Resolve, Archive, Check, Evaluate','Triage, Research, Assign, Close, Escalate'],ans:1,exp:'T.R.A.C.E.: Understand → Reproduce → Analyze (config, data, logs) → Confirm root cause → Explain to customer or Escalate with complete details.'},
+    {q:'A Studio creative shows fallback instead of personalized content. What do you check first?',opts:['Resend the campaign invite','Whether the data source is populated and accessible for that specific user','Delete and re-create the creative','Contact the ESP directly'],ans:1,exp:'Fallback triggers when Studio cannot find the data. First check: is the data source connected and populated?'},
+    {q:'What does T.R.A.C.E. stand for?',opts:['Track, Report, Analyze, Confirm, Escalate','Understand, Reproduce, Analyze, Confirm root cause, Explain/Escalate','Test, Resolve, Archive, Check, Evaluate','Triage, Research, Assign, Close, Escalate'],ans:1,exp:'T.R.A.C.E.: Understand → Reproduce → Analyze → Confirm root cause → Explain or Escalate.'},
   ]},
-  dv_deep:{title:'Wk 3–4 · Da Vinci: Fundamentals',qs:[
-    {q:'What are the three core building blocks of a Da Vinci campaign?',opts:['Campaigns, Audiences, Reports','Template tags, content blocks, templates','Organizations, Accounts, Users','Creatives, ESPs, Data feeds'],ans:1,exp:'Template tags = creative data fields. Content blocks = visual email sections. Templates = overall layouts. These combine to form a Da Vinci send.'},
+  dv_deep:{title:'Wk 3-4: Da Vinci Fundamentals',qs:[
+    {q:'What are the three core building blocks of a Da Vinci campaign?',opts:['Campaigns, Audiences, Reports','Template tags, content blocks, templates','Organizations, Accounts, Users','Creatives, ESPs, Data feeds'],ans:1,exp:'Template tags = creative data fields. Content blocks = visual email sections. Templates = overall layouts.'},
     {q:'A contact received Creative X instead of Creative Y. What do you investigate first?',opts:['The SSO troubleshooter','Campaign config: content block eligibility rules, audience suppression, template tag matching for that contact','The Studio login troubleshooter','Da Vinci Mobile settings'],ans:1,exp:"Decisioning in Da Vinci is driven by content block eligibility rules, template tag matching, and suppression rules. Check these against the contact's data."},
     {q:'Before adding a new user to Da Vinci, what should you always check first?',opts:['Whether their email domain is whitelisted','The Django users tab — to confirm they are not already in the system','The Auth0 Login Experience tab','The Studio login troubleshooter'],ans:1,exp:'Always check Django first before adding. The workflow: Django check → #dv-ia-usermanagement → Okta → add in UI if approved.'},
-    {q:"A client's SSO stops working with a 'thumbprint mismatch' error. Most likely cause and fix?",opts:['Connection name changed — update in Auth0','X509 cert in Auth0 does not match the client IdP — request a fresh PEM/CER cert and update Auth0','ACS URL changed — regenerate in SSO Troubleshooter','SCIM provisioning enabled — disable it'],ans:1,exp:'Thumbprint mismatch = certificate fingerprint mismatch. The cert likely expired or was rotated on the client IdP. Request a new PEM/CER cert and replace it in Auth0.'},
+    {q:"A client SSO stops working with a thumbprint mismatch error. Most likely cause and fix?",opts:['Connection name changed — update in Auth0','X509 cert in Auth0 does not match the client IdP — request a fresh PEM/CER cert and update Auth0','ACS URL changed — regenerate in SSO Troubleshooter','SCIM provisioning enabled — disable it'],ans:1,exp:'Thumbprint mismatch = certificate fingerprint mismatch. The cert likely expired or was rotated on the client IdP. Request a new PEM/CER cert and replace it in Auth0.'},
   ]},
-  studio_adv:{title:'Wk 5–6 · Studio: Troubleshooting',qs:[
-    {q:'A Studio creative works in preview but shows fallback in production sends. Most likely cause?',opts:["ESP isn't connected","Preview uses sample data; production uses the live feed — live data is likely missing or formatted differently for this contact","Creative needs to be deleted and remade","SSO is blocking the render"],ans:1,exp:'Preview vs production discrepancy almost always points to a data issue. Preview uses seed data; production uses the live feed. Check the data source for that specific contact.'},
-    {q:'A client reports their Studio creative is not rendering. What is the first scoping question?',opts:['Ask them to clear cache','Scope: is it all users or one? All email clients or one? Is it reproducible?','Delete and re-create the creative','Escalate immediately to Engineering'],ans:1,exp:'Scope before investigating: widespread or isolated? One email client or all? Reproducible? Scoping guides where you look and prevents wasted investigation.'},
-    {q:'Gap Inc asked MI to wipe all user passwords after a security compromise. Correct response?',opts:['Do it immediately','Clarify what MI can/cannot do for bulk resets, triage urgency, and coordinate with InfoSec before taking any action','Refuse and close the ticket','Ask the client to reset passwords themselves'],ans:1,exp:'Security requests need InfoSec involvement before action. Clarify scope, confirm what MI can do (individual Auth0 resets) vs cannot (bulk wipe), then loop in InfoSec.'},
+  studio_adv:{title:'Wk 5-6: Studio Troubleshooting',qs:[
+    {q:'A Studio creative works in preview but shows fallback in production sends. Most likely cause?',opts:["ESP is not connected","Preview uses sample data; production uses the live feed — live data is likely missing or formatted differently for this contact","Creative needs to be deleted and remade","SSO is blocking the render"],ans:1,exp:'Preview vs production discrepancy almost always points to a data issue. Preview uses seed data; production uses the live feed.'},
+    {q:'A client reports their Studio creative is not rendering. What is the first scoping question?',opts:['Ask them to clear cache','Scope: is it all users or one? All email clients or one? Is it reproducible?','Delete and re-create the creative','Escalate immediately to Engineering'],ans:1,exp:'Scope before investigating: widespread or isolated? One email client or all? Reproducible?'},
+    {q:'Gap Inc asked MI to wipe all user passwords after a security compromise. Correct response?',opts:['Do it immediately','Clarify what MI can/cannot do for bulk resets, triage urgency, and coordinate with InfoSec before taking any action','Refuse and close the ticket','Ask the client to reset passwords themselves'],ans:1,exp:'Security requests need InfoSec involvement before action. Clarify scope, confirm what MI can do vs cannot, then loop in InfoSec.'},
   ]},
-  dv_cases:{title:'Wk 5–6 · Da Vinci: Real Cases',qs:[
+  dv_cases:{title:'Wk 5-6: Da Vinci Real Cases',qs:[
     {q:'The Rocket Companies ticket (ZD #354602) came in with an XML file instead of SAML fields. Correct next step?',opts:['Reject the ticket','Generate fields (Entity ID, ACS URL, Login URL) from the SSO Troubleshooter, send to client, and separately request their X509 cert in PEM/CER format','Use the XML file directly in Auth0','Escalate immediately to Engineering'],ans:1,exp:'The XML from the client is not what Auth0 needs. Generate correct SAML fields from the SSO Troubleshooter and send those. Separately request the X509 Signing Certificate in PEM or CER format.'},
-    {q:"On the Kohl's ticket (ZD #355465), users accepted the invite and got a 404. Investigation path?",opts:['Tell client to clear cache','Check Auth0 login history, check Django users tab, confirm org vs account level state, then investigate invite flow','Resend invite email immediately','Escalate to Engineering as a bug'],ans:1,exp:"Start with Auth0 history logs to see what happened post-invite, then check Django for user state. Check org vs account level. Resending without investigation is why this became recurring for Kohl's."},
-    {q:"On CB2 (ZD #352051), the platform showed 'email already taken' when inviting a user to a second account. Cause?",opts:['A bug in the invite system',"User's email already exists in DV (in another account) — add them to the additional account directly, do not re-invite","SSO connection is broken","User needs a new email address"],ans:1,exp:"'Email already taken' means the user already exists in Da Vinci. Don't re-invite — add them to the additional account directly from within that account's user management page."},
-    {q:'On the Gap cert renewal (ZD #355010), what did Engineering do vs TS?',opts:['TS did everything','Engineering generated the 4096-bit CSR; TS coordinated the handoff, processed the signed cert from Gap, and confirmed renewal across all domains','TS generated the CSR and Eng processed the cert','Client managed the entire renewal'],ans:1,exp:'Cert renewal split: Engineering generates the CSR, TS coordinates the client handoff and processes the signed cert when returned, then confirms renewal is live across all client domains.'},
+    {q:"On the Kohls ticket (ZD #355465), users accepted the invite and got a 404. Investigation path?",opts:['Tell client to clear cache','Check Auth0 login history, check Django users tab, confirm org vs account level state, then investigate invite flow','Resend invite email immediately','Escalate to Engineering as a bug'],ans:1,exp:"Start with Auth0 history logs to see what happened post-invite, then check Django for user state."},
+    {q:"On CB2 (ZD #352051), the platform showed email already taken when inviting a user to a second account. Cause?",opts:['A bug in the invite system',"User email already exists in DV (in another account) — add them to the additional account directly, do not re-invite","SSO connection is broken","User needs a new email address"],ans:1,exp:"'Email already taken' means the user already exists in Da Vinci. Do not re-invite — add them to the additional account directly."},
+    {q:'On the Gap cert renewal (ZD #355010), what did Engineering do vs TS?',opts:['TS did everything','Engineering generated the 4096-bit CSR; TS coordinated the handoff, processed the signed cert from Gap, and confirmed renewal across all domains','TS generated the CSR and Eng processed the cert','Client managed the entire renewal'],ans:1,exp:'Cert renewal split: Engineering generates the CSR, TS coordinates the client handoff and processes the signed cert when returned.'},
   ]},
-
-  studio_apps:{title:'Wk 9-10 Quiz: Studio App Types',qs:[
-    {q:'You open a Studio app Javascript panel and see: const app = new studioEa2D0Aa9.A(); What type of app is this?',opts:['Custom App built by Solutions Dev','Out-of-the-Box (OOTB) app','Custom Build with extra Javascript','Da Vinci creative'],ans:1,exp:'OOTB apps initialize with a machine-generated ID in the format studioXXXXXXXX.A(). Custom Apps use var app = new AppName() where AppName matches the title in the App Gallery.'},
-    {q:'You open a Studio app and see: var app = new ElasticUpcomingWebinarsByTheme145675(); What type of app is this?',opts:['An OOTB app','A Custom App built by Solutions Dev','A Custom Build','A data source app'],ans:1,exp:'Custom Apps initialize a new named instance in their Javascript panel. The name usually matches the app title in the App Gallery. This distinguishes Custom Apps from OOTB apps.'},
-    {q:'What is a Custom Build in Studio?',opts:['A brand new app built from scratch by MCS','An OOTB app embellished with Custom Properties, Custom Tools, or Javascript by MCS','An app imported from a third-party','A Da Vinci app embedded in Studio'],ans:1,exp:'A Custom Build is an OOTB app at its core. MCS has added Custom Properties, Custom Tools, or Javascript on top to achieve additional functionality.'},
-    {q:'Where do you look to confirm Custom Properties were added to a Studio app?',opts:['The App Gallery page','Creative Settings > App Details > Open Timeline, and the Customize panel (Javascript, Custom Properties, Custom Tools)','The Da Vinci organizations page','The Auth0 dashboard'],ans:1,exp:'Click Customize in the bottom left while editing an app to see the Javascript panel, Custom Properties, and Custom Tools. You can also check the app Timeline under Creative Settings > App Details > Open Timeline.'},
-    {q:'A Custom App is broken. Who owns the fix?',opts:['Tech Support investigates and fixes it directly','Solutions Dev owns Custom Apps — escalate there, not to TS or Engineering','The client IT team','CXM handles all Custom App issues'],ans:1,exp:'Custom Apps are built and owned by Solutions Development. When a Custom App breaks, the escalation goes to Solutions Dev — not to Engineering or TS to debug directly.'},
+  studio_apps:{title:'Wk 9-10: Studio App Types',qs:[
+    {q:'What is the clearest indicator that a Studio app is a custom app (not OOTB)?',opts:['It has more than 3 properties','The JavaScript panel shows studioXXXX.A() style initialization instead of var app = new AppName()','The app was created before 2022','The app has a custom color scheme'],ans:1,exp:"Custom apps use a numeric ID pattern like studio1234.A(). OOTB apps use a named constructor like var app = new CountdownApp(). The JS panel is the most reliable tell."},
+    {q:'A client reports their custom Studio app is broken. Who do you escalate to?',opts:['Directly to Engineering','Solutions Development team — custom apps are built and maintained by Solutions Dev, not TS','The CXM only','Log it in Shortcut and wait'],ans:1,exp:'Custom apps are built and owned by the Solutions Development team. TS handles OOTB apps; Solutions Dev handles custom apps and custom builds.'},
+    {q:'Where do you look to see when custom properties were added to a Studio app?',opts:['The Zendesk ticket history','The app Timeline in Studio — it shows property creation dates and changes','Auth0 logs','The Django audit trail'],ans:1,exp:"The app Timeline in Studio shows the full history of when properties and configurations were added. It's the first place to check when diagnosing a custom app issue."},
+    {q:'A new hire asks: when creating a Studio campaign, what is the correct sequence?',opts:['Creative → Data source → App → Campaign','Data source → App → Creative → Campaign → Test','Campaign → App → Data source → Creative','Test → Campaign → App → Data source'],ans:1,exp:'The correct sequence: set up the data source first, then configure the app to use it, then create the creative, then set up the campaign and test.'},
   ]},
-  dv_platform:{title:'Wk 9-10 Quiz: Da Vinci Campaigns and Creatives',qs:[
-    {q:'In Da Vinci, what is the correct relationship between Campaign, Template, Content Block, and Creative?',opts:['Campaign = layout, Template = experience, Content Block = asset, Creative = placement','Campaign = message experience, Template = layout, Content Block = placement, Creative = reusable content asset','Campaign = asset, Template = placement, Content Block = layout, Creative = experience','They are all interchangeable terms'],ans:1,exp:'Campaign = the full message experience. Template = the layout inside the Campaign. Content Block = the placement inside the Template. Creative = the reusable content asset that fills a Content Block.'},
-    {q:'A Content Block is set as static. What does this mean?',opts:['The block is broken','The same content appears for every recipient — used for logos, footers, navigation','Da Vinci chooses a different Creative for each recipient','The Creative inside cannot be edited'],ans:1,exp:'Static Content Blocks show the same content to every eligible recipient. They are used for fixed brand elements like logos, headers, and footers. Dynamic Content Blocks are where Da Vinci personalizes by choosing from multiple eligible Creatives.'},
-    {q:'What is the correct Da Vinci campaign setup sequence?',opts:['Configure Campaign, Build Template, Upload Creatives, Run model, Analyze','Build Template, Build Creative library, Configure Campaign, Run Da Vinci model, Analyze performance','Upload Creatives, Run model, Configure Campaign, Build Template, Analyze','Run model first then build Template and Creatives'],ans:1,exp:'Correct sequence: 1) Build Template structure, 2) Build Creative library, 3) Configure Campaign, 4) Run Da Vinci model, 5) Analyze performance.'},
-    {q:'Two recipients received different Main Story Creatives in the same campaign send. What is the correct explanation?',opts:['A bug caused the wrong Creative to be served','The Main Story is a dynamic Content Block — Da Vinci selected a different eligible Creative for each recipient based on eligibility rules','The client uploaded duplicate Creatives','The Template was configured incorrectly'],ans:1,exp:'This is expected Da Vinci behavior. Dynamic Content Blocks allow Da Vinci to choose from multiple eligible Creatives. The marketer sets the rules; Da Vinci selects the best fit for each recipient within those rules.'},
-    {q:'When should Send Time Personalization (STP) NOT be used?',opts:['For campaigns with more than 100k contacts','For sends under 10k contacts — STP can cause scheduling issues at low volumes','STP should always be used','STP should never be used for email'],ans:1,exp:'STP should not be used for sends under 10k contacts because it can cause scheduling issues. Check the Guru STP doc for the full list of edge cases.'},
+  dv_platform:{title:'Wk 9-10: Da Vinci Campaigns and Creatives',qs:[
+    {q:'What is STP (Send-Time Personalization) and when should you NOT recommend it?',opts:['STP is a campaign type — avoid it for email campaigns','STP selects content at send time rather than engagement time — it should not be used for audiences under 10,000 contacts because there is not enough data for the model','STP is an A/B testing feature — avoid it in production','STP requires a custom data feed — avoid it for OOTB integrations'],ans:1,exp:'STP makes decisioning decisions at send time (not click/open time). The model needs sufficient data volume to make meaningful decisions — under 10k contacts there is not enough signal and clients should use standard decisioning instead.'},
+    {q:'What is the correct order for creating a Da Vinci campaign?',opts:['Creative → Content block → Template → Campaign','Campaign setup → Audience selection → Content blocks → Template → Test → Launch','Template → Campaign → Audience → Creative','Audience → Creative → Content block → Campaign'],ans:1,exp:'Da Vinci campaign creation sequence: start with campaign setup (name, type, ESP), select audience, configure content blocks with creatives, set up the template, run a test, then launch.'},
+    {q:'A client says 30% of contacts in their DV campaign received the fallback creative instead of a personalized one. First investigation step?',opts:['Restart the campaign','Check the content block eligibility rules for those contacts — are they suppressed? Is required data missing? Is the creative inactive?','Re-upload the contact list','Ask the client to resend the campaign'],ans:1,exp:'Fallback in DV almost always means those contacts did not meet an eligibility rule. Check content block rules, confirm the contacts have the required data attributes, and verify the creative is active.'},
   ]},
-  studio_datasources:{title:'Wk 11-12 Quiz: Studio Data Sources and Integrations',qs:[
-    {q:'What are the four Studio integration types?',opts:['CSV, JSON, XML, YAML','CSV files, API, Incoming Webhooks (CDAPI), Behavioral Scripts','FTP, SFTP, API, Database','CSV, API, SSO, OAuth'],ans:1,exp:'Studio supports four integration types: CSV Files (uploaded or via SFTP), API (Studio fetches from a client endpoint), Incoming Webhooks/CDAPI (event-based data pushed into Studio from CDPs), and Behavioral Scripts (capture on-site behavior).'},
-    {q:'A client says their Studio personalization stopped updating. The data source is an API. What do you check first?',opts:['Delete and recreate the data source','Check the cache in the data source UI and use the API Response Preview to see what Studio is currently receiving','Ask the client to resend the email','Check Auth0 login history'],ans:1,exp:'For a stale or broken API data source, check the data source cache and use the API Response Preview window in the data source UI. This shows exactly what Studio is currently receiving from the API endpoint.'},
-    {q:'What is CDAPI (Customer Data API) in Studio?',opts:['A tool for creating new Studio campaigns','An incoming webhook that lets clients push event-based behavioral data into Studio from CDPs or internal systems in real time','A CSV upload tool for contact data','An SSO authentication method'],ans:1,exp:'CDAPI is an incoming webhook integration. Clients push event-based behavioral data from CDPs, ESPs, or internal systems into Studio. The data is stored temporarily in a customer profile within Studio and can be used to personalize content.'},
-    {q:'A client asks how to set up a CSV data source that updates automatically every day. What do you tell them?',opts:['CSV data sources are always manual','They can configure a File Integration via SFTP — Studio will pull the latest file from the SFTP location on a scheduled cadence','They need to use the API integration type for automated updates','CSV automation requires a Solutions Architecture engagement'],ans:1,exp:'CSV data sources support automated updates via SFTP. The client configures the SFTP connection in Data Sources > New Data Source, sets the file path, and Studio pulls the latest file on a scheduled cadence.'},
-    {q:'How do you investigate which campaigns are currently using a specific API data source?',opts:['Search for the data source name in Zendesk','Navigate to app.movableink.com/data_sources/details/<ID>/api — it shows all campaigns hitting that endpoint','Ask the CXM to check with the client','Run a Loki log query for the data source ID'],ans:1,exp:'You can find which campaigns are using a specific API data source by going to the data source detail page at app.movableink.com/data_sources/details/<ID>/api — it shows all campaigns and apps actively hitting that endpoint.'},
+  dv_importjobs:{title:'Wk 11-12: Da Vinci Import Jobs and Audiences',qs:[
+    {q:'What is the SLO for a Da Vinci event data import job?',opts:['1 hour','10 minutes','24 hours','30 seconds'],ans:1,exp:'Event data import jobs should process within 10 minutes. Contact/product data jobs run on a cron schedule (frequency depends on client configuration).'},
+    {q:'What is the difference between an audience filter and an audience split in Da Vinci?',opts:['Filters are for email, splits are for mobile','Filters control who is eligible for a campaign; splits divide eligible contacts into groups to receive different experiences within the same campaign','Filters are real-time, splits are batch','There is no difference — they are the same feature with different names'],ans:1,exp:'Filters gate entry into the campaign (eligibility). Splits happen after entry — they give different subgroups different creative experiences within the same campaign. Both can be in play at the same time.'},
+    {q:'A client reports their Da Vinci audience is much smaller than expected. What do you check first?',opts:['The campaign schedule','The audience filters — are they too restrictive? Is the required data loaded? Are suppression rules removing contacts?','The ESP integration','The SSO configuration'],ans:1,exp:'Unexpected audience size is almost always a filter or data issue. Check: are filters removing contacts correctly or too aggressively? Is the import job that loads required data running and completing on time?'},
   ]},
-  dv_importjobs:{title:'Wk 11-12 Quiz: Da Vinci Import Jobs and Audiences',qs:[
-    {q:'What is the difference between an event data import job and a non-event data import job in Da Vinci?',opts:['There is no difference — both process the same type of data','Event data jobs import behavioral and conversion data. Non-event data jobs import contact data or product data','Event jobs run once only; non-event jobs run on a schedule','Non-event jobs are faster to process than event jobs'],ans:1,exp:'Event data jobs handle behavioral and conversion data — things contacts have done (purchases, clicks, opens). Non-event data jobs handle descriptive data about contacts or products — like contact attributes, loyalty status, or product catalog data.'},
-    {q:'An event data import job has been running for 20 minutes and has not completed. Is this normal?',opts:['Yes, event jobs always take 20-30 minutes','No — event data import jobs should process within 10 minutes. A 20-minute delay is outside SLO and should be investigated','Yes, it depends on the file size','No, all jobs should complete within 2 minutes'],ans:1,exp:'The SLO for event data import jobs is processing within 10 minutes of being queued. A 20-minute delay is outside SLO. Investigate by checking the job status, the time delta between queued and processing, and the data size. Escalate to Engineering if stuck.'},
-    {q:'What is the difference between an Audience Filter and an Audience Split in Da Vinci?',opts:['They are the same thing','Audience Filters control eligibility (who can receive a campaign or creative). Audience Splits divide eligible recipients into groups that receive different experiences within the same campaign','Audience Filters are for contacts; Audience Splits are for campaigns','Splits are only used for A/B testing'],ans:1,exp:'Filters control eligibility — they narrow down who is eligible to receive a campaign or creative, evaluated before Da Vinci decisioning runs. Splits divide the eligible audience into groups that receive different experiences within the same send.'},
-    {q:'1-800-Flowers reports a large discrepancy between their Da Vinci audience count and their SFMC list. What is your first step?',opts:['Tell the client to re-upload their audience file','Check whether both counts are measuring the same thing — Da Vinci evaluates audience rules against contact data, while SFMC counts may reflect different suppression or segmentation logic','Escalate to Engineering immediately','Ask the client to delete and recreate the audience'],ans:1,exp:'Audience count discrepancies between Da Vinci and an ESP are almost always caused by measuring different things. Always confirm both sides are measuring the same population before escalating.'},
-    {q:'A client wants different groups in the same Da Vinci campaign send to receive completely different email experiences. Which feature should they use?',opts:['Audience Filters — set a different filter for each creative','Audience Splits — splits allow different groups within the same campaign to receive different experiences','Seed Audiences — create a seed for each experience','Da Vinci does not support multiple experiences in one send'],ans:1,exp:'Audience Splits are the right tool. Splits allow the marketer to divide the eligible campaign audience into distinct groups, with each group receiving a different experience within the same send. Filters are for controlling eligibility, not creating differentiated experiences.'},
-  ]},  final:{title:'Wk 7–8 · Final Assessment',qs:[
-    {q:'A client emails support@ about a new DV user who accepted the invite, set a password, but hit a 404. No account managers. What do you do?',opts:['Add the user yourself since there are no managers','Log in Okta/Zendesk, CC the CXM and company email alias, confirm with CXM in Slack, then investigate Auth0 and Django before taking action','Tell client to contact their IT department','Escalate to Engineering immediately'],ans:1,exp:"No managers doesn't mean you act unilaterally. Log in Okta/Zendesk, CC CXM and company alias, confirm before acting. Investigate Auth0 history and Django to diagnose the 404 root cause — don't just resend the invite."},
+  studio_datasources:{title:'Wk 11-12: Studio Data Sources and Integrations',qs:[
+    {q:'A Studio data source stopped returning data. What is the first thing to check?',opts:['Delete and recreate the data source','Preview the API response within the data source settings — confirm the endpoint is returning data and check for auth/format changes','Ask the client to resend the file','Escalate to Engineering immediately'],ans:1,exp:"The data source preview shows the live API response. If it's empty or erroring, that confirms the issue is upstream (the API endpoint, auth token, or data format changed). This tells you exactly what to ask the client."},
+    {q:'What is CDAPI and what type of data does it handle?',opts:['Campaign Data API — campaign configuration data','Customer Data API — incoming event-based behavioral data from CDPs or internal systems flowing into Studio','Content Delivery API — how Studio renders images at open time','Client Dashboard API — reporting data'],ans:1,exp:'CDAPI = Customer Data API. It is an incoming webhook that lets CDPs (like Salesforce, Braze) or internal systems push event-based behavioral data into Studio in real time.'},
+    {q:'A client asks why their Studio creative is not personalizing for a user who visited the product page yesterday. The integration type is a behavioral script. What do you investigate?',opts:['Check the ESP connection','Confirm the behavioral script is firing on the product page, that the event data is reaching Studio via CDAPI or a behavioral integration, and that the data is linked to the correct user identifier','Delete the creative and start over','Check the Auth0 connection'],ans:1,exp:'Behavioral personalization requires: (1) the script firing on the page, (2) the event data reaching Studio, (3) the data being matched to a user. Trace each step in sequence.'},
+  ]},
+  incident_response:{title:'Incident Response — Statuspage & Channels Quiz',qs:[
+    {q:'Multiple clients are reporting Studio login failures at the same time. What is the FIRST action?',opts:['Immediately post on Statuspage','Post in #tech-support-private with @here to confirm if others are seeing it','Create a Zendesk Problem ticket','Page Engineering directly'],ans:1,exp:'Always confirm in #tech-support-private first. Posting on Statuspage prematurely, without confirming the issue is global, is a mistake.'},
+    {q:'You have confirmed a global incident. Where do you post the Statuspage message AFTER publishing it?',opts:['#eng-incidents','#tech-support-private','#issue-resolution','#incident-support-team'],ans:2,exp:'After publishing on Statuspage, copy the exact message and Statuspage link into #issue-resolution. This is the channel where the broader team and automations track ongoing incidents.'},
+    {q:'Who can post on Statuspage?',opts:['Any TS team member','L2 and above only','Only the on-call engineer','CX Leadership'],ans:1,exp:'Statuspage posting is handled by L2+ team members. L1 engineers should alert an L2 to handle the post.'},
+    {q:'What is the purpose of a Zendesk Problem ticket during a global incident?',opts:['To replace the individual client Incident tickets','To group all related client Incident tickets under one parent ticket for tracking','To notify Engineering of the issue','To trigger an automatic Statuspage post'],ans:1,exp:'A Problem ticket acts as the parent record. Individual client Incident tickets are linked to it, so the team can track all affected clients in one place and communicate resolution at scale.'},
+    {q:'How often should you post a Statuspage update during an ongoing incident?',opts:['Once when it starts and once when it ends','Every 15 minutes','Every 30 minutes until resolved','Only when there is new information from Engineering'],ans:2,exp:'The standard is a Statuspage update every 30 minutes while the incident is active, even if the message is "We are still investigating." Clients and CX need to know the team is on it.'},
+  ]},
+  dv_advanced:{title:'Wk 13-14: Da Vinci Advanced Troubleshooting',qs:[
+    {q:'What is the darkops channel in Da Vinci and when do you use it?',opts:['A Slack channel for internal team announcements','A Da Vinci internal investigation tool/log that shows content selection and suppression details for a specific contact — used when you need to understand exactly why a contact received a specific creative or was suppressed','A campaign type for dark-launch testing','An Engineering monitoring dashboard'],ans:1,exp:'Darkops is a Da Vinci investigation tool that shows the full decisioning trace for a contact — what content was considered, what was selected, and what was suppressed. It is the primary tool for creative personalization failure investigations.'},
+    {q:'What is a deployment level suppression and what impact does it have?',opts:['A Zendesk ticket status','A suppression rule applied at the deployment (send) level that prevents specific contacts from receiving content, regardless of campaign-level audience rules — it can silently remove contacts from a send','A client billing setting','An Engineering flag on a campaign'],ans:1,exp:'Deployment level suppressions operate at a higher level than campaign audience rules. They can suppress contacts even if the contact passes all campaign filters. When audience size is unexpectedly small, check deployment suppressions.'},
+    {q:'A Da Vinci proof renders differently than production. First investigation step?',opts:['Ask the client to resend the proof','Check whether the proof is using seed data vs the same data pipeline as production — proofing issues are often data or eligibility rule differences, not rendering bugs','Delete and re-create the creative','Escalate immediately to Engineering'],ans:1,exp:'Proof vs production discrepancies almost always come from data differences. Proofs use seed/test data; production uses the live pipeline. Confirm the proof contact has the same data attributes as a production contact that rendered correctly.'},
+  ]},
+  final:{title:'Wk 7-8: Final Assessment',qs:[
+    {q:'A client emails support about a new DV user who accepted the invite, set a password, but hit a 404. No account managers available. What do you do?',opts:['Add the user yourself since there are no managers','Log in Okta/Zendesk, CC the CXM and company email alias, confirm with CXM in Slack, then investigate Auth0 and Django before taking action','Tell client to contact their IT department','Escalate to Engineering immediately'],ans:1,exp:"No managers does not mean you act unilaterally. Log in Okta/Zendesk, CC CXM and company alias, confirm before acting. Investigate Auth0 history and Django to diagnose the 404 root cause."},
     {q:'What must a complete escalation package include?',opts:['Just the ZD ticket link','Issue, customer impact, expected vs actual behavior, steps to reproduce, investigation performed, evidence, suspected root cause, and urgency','A screenshot and the customer email','Only the ZD ticket number'],ans:1,exp:'A complete escalation package has all 8 elements. Missing any slows Engineering down significantly.'},
     {q:'How do you add a subdomain so @subsidiary.company.com users can log in via SSO?',opts:['Create a new SSO connection for the subdomain','Auth0 → existing SAML connection → Login Experience tab → add subdomain comma-separated in Identity Provider domains → Save','Delete existing connection and rebuild with both domains','Ask client to use @company.com addresses instead'],ans:1,exp:'No new connection needed. Auth0 → Authentication → Enterprise → SAML → find the client connection → Login Experience → add the subdomain comma-separated → Save.'},
-    {q:'In one sentence, what is the key operational difference between Studio and Da Vinci for support?',opts:['Studio is email only; Da Vinci is web and mobile','Studio issues are about content rendering, data, and config — Da Vinci issues are about campaign decisioning, audience logic, and why a contact received a specific experience','There is no functional difference from a support perspective','Studio is older; Da Vinci is the newer replacement'],ans:1,exp:'Studio = content and rendering (what does the image look like, why is it not showing). Da Vinci = decisioning (why did this contact get this creative, what data or rules drove that). This split tells you where to start on any ticket.'},
+    {q:'What is the key operational difference between Studio and Da Vinci for support?',opts:['Studio is email only; Da Vinci is web and mobile','Studio issues are about content rendering, data, and config — Da Vinci issues are about campaign decisioning, audience logic, and why a contact received a specific experience','There is no functional difference from a support perspective','Studio is older; Da Vinci is the newer replacement'],ans:1,exp:'Studio = content and rendering. Da Vinci = decisioning (why did this contact get this creative). This split tells you where to start on any ticket.'},
   ]}
 };
 
-
 const caseGroups=[
-  {icon:'🔐',header:'Login and Okta tickets — Studio',cases:[
-    {type:'zd',badge:'ZD #352902',title:'Gap Inc — emergency password reset for all Studio/DV users',body:'Gap flagged a security compromise and asked MI to wipe all passwords. Learn: what MI can and cannot do for bulk resets, how to scope a security-related access request, and how to coordinate with InfoSec.',zdUrl:'https://movableink.zendesk.com/agent/tickets/352902'},
-    {type:'zd',badge:'ZD #353941',title:'Paysafe — user locked out after 2FA reset, authenticator code always invalid',body:'User switched phones and could not log in after multiple 2FA resets. Both authenticators returned invalid code. Learn: how to investigate persistent 2FA failures and when to involve Engineering.',zdUrl:'https://movableink.zendesk.com/agent/tickets/353941'},
-    {type:'zd',badge:'ZD #338254',title:'Currys — DV access request for existing Studio user',body:'Client requested DV access for a user who already had Studio access. Classic pattern: client assumes Studio access = DV access.',zdUrl:'https://movableink.zendesk.com/agent/tickets/338254'},
+  {title:'🔐 Login and Okta tickets — Studio',cases:[
+    {type:'zd',badge:'ZD #352902',title:'Gap Inc — emergency password reset request after security compromise',body:'Gap flagged a security compromise and asked MI to wipe all passwords. What MI can/cannot do for bulk resets, InfoSec coordination.',zdUrl:'https://movableink.zendesk.com/agent/tickets/352902'},
+    {type:'zd',badge:'ZD #353941',title:'Paysafe — 2FA locked out after switching phones',body:'User switched from Android to iPhone, persistent 2FA failures after multiple resets. When to involve Engineering for 2FA issues.',zdUrl:'https://movableink.zendesk.com/agent/tickets/353941'},
+    {type:'zd',badge:'ZD #338254',title:'Currys — DV access request for existing Studio user',body:'Client assumed Studio access = DV access. Classic platform separation example.',zdUrl:'https://movableink.zendesk.com/agent/tickets/338254'},
   ]},
-  {icon:'🔑',header:'SSO setup tickets',cases:[
-    {type:'zd',badge:'ZD #354602',title:'Rocket Companies — SSO setup with child accounts and XML file',body:'Client submitted an XML file instead of individual SAML fields. Parent org with 3 child accounts. Learn: how to extract SAML fields from the SSO Troubleshooter and handle non-standard submissions.',zdUrl:'https://movableink.zendesk.com/agent/tickets/354602',slackUrl:'https://ink.enterprise.slack.com/archives/C0B969VUR7A/p1787591434682279'},
-    {type:'sl',badge:'Slack — Rocket SSO live thread',title:'Nizam + Bryan Pyle: real-time SSO setup',body:'See how TS and CX collaborate to gather org structure, generate SAML fields, handle the XML edge case, and request the X509 cert in PEM/CER format.',slackUrl:'https://ink.enterprise.slack.com/archives/C0B969VUR7A/p1787591434682279'},
-    {type:'zd',badge:'ZD #352523',title:'Mercedes-Benz — SSO setup, client mid-SAML config',body:'Client needed more time to complete their SAML config. Learn: correct follow-up cadence when a client goes quiet mid-setup.',zdUrl:'https://movableink.zendesk.com/agent/tickets/352523'},
-    {type:'zd',badge:'ZD #354503',title:'REI — SSO setup, Azure SAML, cert format blocked',body:'Client sent cert in wrong format. Learn: what a well-formed SSO request looks like and how to ask for PEM/CER resubmission.',zdUrl:'https://movableink.zendesk.com/agent/tickets/354503'},
-    {type:'sl',badge:'Slack — Jetstar SSO login loop',title:'SSO debug: client sent the wrong SAML login URL',body:'Jetstar users stuck in a double-login/MFA loop. Client sent auth.movableink.com/login instead of their IDP URL.',slackUrl:'https://ink.enterprise.slack.com/archives/C0AQCK7S5J6/p1788995090267219'},
+  {title:'🔑 SSO setup tickets',cases:[
+    {type:'zd',badge:'ZD #354602',title:'Rocket Companies — SSO setup with XML file edge case',body:'Client submitted XML instead of SAML fields. Parent org with 3 child accounts. How to generate correct fields and handle non-standard submissions.',zdUrl:'https://movableink.zendesk.com/agent/tickets/354602',slackUrl:'https://ink.enterprise.slack.com/archives/C0B969VUR7A/p1787591434682279'},
+    {type:'zd',badge:'ZD #352523',title:'Mercedes-Benz — SSO setup, client needs time to complete SAML config',body:'Standard new SSO setup where the client needed time on their end. Full SSO handoff process and follow-up cadence.',zdUrl:'https://movableink.zendesk.com/agent/tickets/352523'},
+    {type:'zd',badge:'ZD #354503',title:'REI — SSO with Azure SAML, cert submitted in wrong format',body:'Client sent cert in wrong format (not PEM/CER). How to ask for resubmit and what to check while waiting.',zdUrl:'https://movableink.zendesk.com/agent/tickets/354503'},
+    {type:'sl',badge:'Slack — Jetstar SSO loop',title:'Jetstar: wrong SAML login URL causing double-login/MFA loop',body:'Client sent auth.movableink.com/login instead of their IDP URL. How to identify wrong SAML URL and hold off Eng escalation.',slackUrl:'https://ink.enterprise.slack.com/archives/C0AQCK7S5J6/p1788995090267219'},
+    {type:'sl',badge:'Slack — Rocket SSO thread',title:'Nizam + Bryan Pyle: live SSO setup collaboration',body:'Full live thread showing real-time SSO setup: org structure confirmation, SAML field generation, XML edge case, cert format request.',slackUrl:'https://ink.enterprise.slack.com/archives/C0B969VUR7A/p1787591434682279'},
   ]},
-  {icon:'👥',header:'DV user management tickets',cases:[
-    {type:'zd',badge:'ZD #355465',title:'Kohls — recurring new user 404 on DV invite',body:'Users accepted invite, set password, then landed on a 404. Learn: how to investigate Auth0 and Django and identify org vs account level issues.',zdUrl:'https://movableink.zendesk.com/agent/tickets/355465',slackUrl:'https://ink.enterprise.slack.com/archives/C0AQCK7S5J6/p1788354398351219'},
-    {type:'zd',badge:'ZD #352051',title:'CB2 — email already taken when inviting user to second account',body:'User had Crate access but not CB2 US or CA. Platform blocked invite with email already taken error. Learn: how to add existing users to additional accounts without re-inviting.',zdUrl:'https://movableink.zendesk.com/agent/tickets/352051'},
-    {type:'sl',badge:'Slack — DV invite emails not received',title:'Crate and Barrel: SC-219868 — DV invite emails not delivered',body:'Users were not receiving invite emails despite successful sends. Eng marked Not a Bug but issue persisted.',slackUrl:'https://ink.enterprise.slack.com/archives/C04RPJN7HUN/p1789497794323049'},
-    {type:'sl',badge:'Slack — Okta access request pattern',title:'Processing routine Okta access requests',body:'Multiple Okta requests in the daily queue. Learn: what they look like and how to distinguish routine requests from those needing CXM approval.',slackUrl:'https://ink.enterprise.slack.com/archives/C0AQCK7S5J6/p1789081509110719'},
-    {type:'zd',badge:'Okta #8930',title:'Successful Okta access request — new user granted DV access',body:'A routine Okta access request processed without issues. Learn: what a well-formed access request looks like and what the approval flow looks like.',zdUrl:'https://movableink.at.okta.com/next/requests/8930'},
-    {type:'zd',badge:'Okta #8926',title:'Successful Okta request — company name and org setting change',body:'A simple org name or company setting change processed via Okta. Learn: how name change and org config requests come in and what a clean resolution looks like.',zdUrl:'https://movableink.at.okta.com/next/requests/8926'},
+  {title:'👥 DV user management tickets',cases:[
+    {type:'zd',badge:'ZD #355465',title:"Kohls — recurring new user 404 on DV invite",body:'Users accepted invite, set password, then landed on a 404. Auth0 and Django investigation path, org vs account level.',zdUrl:'https://movableink.zendesk.com/agent/tickets/355465',slackUrl:'https://ink.enterprise.slack.com/archives/C0AQCK7S5J6/p1788354398351219'},
+    {type:'zd',badge:'ZD #352051',title:'CB2 — email already taken when inviting user to second account',body:"User had Crate access but platform blocked CB2 invite. How to add existing DV users to additional accounts.",zdUrl:'https://movableink.zendesk.com/agent/tickets/352051'},
+    {type:'zd',badge:'Okta #8930',title:'Successful Okta access request — new DV user granted access',body:'Routine Okta access request processed without issues. What a well-formed access request looks like.',zdUrl:'https://movableink.at.okta.com/next/requests/8930'},
+    {type:'zd',badge:'Okta #8926',title:'Successful Okta request — company name change',body:'Simple org name change via Okta. How name change requests come in and what a clean resolution looks like.',zdUrl:'https://movableink.at.okta.com/next/requests/8926'},
+    {type:'sl',badge:'Slack — Crate and Barrel invite emails',title:'DV invite emails not delivered, Eng closed as Not a Bug',body:"Users not receiving invite emails. Eng marked 'Not a Bug' but issue persisted. Email delivery investigation and re-escalation.",slackUrl:'https://ink.enterprise.slack.com/archives/C04RPJN7HUN/p1789497794323049'},
+    {type:'sl',badge:'Slack — Okta access patterns',title:'Processing routine Okta access requests in the queue',body:'Multiple Okta requests in the daily queue. How to triage routine vs CXM-approval required requests.',slackUrl:'https://ink.enterprise.slack.com/archives/C0AQCK7S5J6/p1789081509110719'},
   ]},
-  {icon:'🔒',header:'SSL certificate renewal tickets',cases:[
-    {type:'zd',badge:'ZD #355987',title:'Chewy — successful SSL cert installation (simple example)',body:'A clean, resolved cert installation ticket. Read this to understand what a standard cert install looks like from start to finish.',zdUrl:'https://movableink.zendesk.com/agent/tickets/355987'},
-    {type:'zd',badge:'ZD #355489',title:'Kohls — emergency cert migration to Lets Encrypt',body:'Client migrating cert provider with hard Sept 18 deadline. Learn: emergency cert tickets and cert installation workflow.',zdUrl:'https://movableink.zendesk.com/agent/tickets/355489'},
-    {type:'zd',badge:'ZD #355010',title:'Gap Inc — SSL cert renewal, CSR to signed cert flow',body:'Eng generated 4096-bit CSR, Gap signed and returned. Learn: the full cert renewal back-and-forth and what Engineering vs TS owns.',zdUrl:'https://movableink.zendesk.com/agent/tickets/355010',slackUrl:'https://ink.enterprise.slack.com/archives/C0AQCK7S5J6/p1788390356451749'},
+  {title:'🔒 SSL certificate renewal tickets',cases:[
+    {type:'zd',badge:'ZD #355987',title:'Chewy — successful cert installation (clean example)',body:'A clean resolved cert installation from start to finish. Standard cert install request, back-and-forth, successful close.',zdUrl:'https://movableink.zendesk.com/agent/tickets/355987'},
+    {type:'zd',badge:'ZD #355489',title:"Kohls — emergency cert migration to Lets Encrypt",body:"Client migrating from own cert provider to Lets Encrypt with hard Sept 18 deadline. Emergency cert tickets and cert installation workflow.",zdUrl:'https://movableink.zendesk.com/agent/tickets/355489'},
+    {type:'zd',badge:'ZD #355010',title:'Gap Inc — SSL cert renewal, CSR to signed cert flow',body:'Engineering generated 4096-bit CSR, Gap signed and returned. Full cert renewal back-and-forth and what Engineering vs TS owns.',zdUrl:'https://movableink.zendesk.com/agent/tickets/355010',slackUrl:'https://ink.enterprise.slack.com/archives/C0AQCK7S5J6/p1788390356451749'},
   ]},
-  {icon:'⚙️',header:'DV campaign and run failure tickets',cases:[
-    {type:'zd',badge:'ZD #357151',title:'PB Kids — Da Vinci campaign stuck on Syncing',body:'Campaign was stuck on Syncing despite the client trying to unlock and re-lock it. Learn: what a campaign sync failure looks like and how to investigate.',zdUrl:'https://movableink.zendesk.com/agent/tickets/357151'},
-    {type:'zd',badge:'ZD #357137',title:'Ballard Designs — standard run failed: ValidationError incomplete content blocks',body:'Automated run alert: 2 campaigns failed with a ValidationError. Learn: how to read a DV run failure alert and investigate which block is incomplete.',zdUrl:'https://movableink.zendesk.com/agent/tickets/357137'},
+  {title:'⚙️ DV campaign and run failure tickets',cases:[
+    {type:'zd',badge:'ZD #357151',title:'PB Kids — Da Vinci campaign stuck on Syncing',body:'Campaign stuck on Syncing despite unlock/re-lock attempts. Campaign sync failure investigation: state, audience lock, run logs.',zdUrl:'https://movableink.zendesk.com/agent/tickets/357151'},
+    {type:'zd',badge:'ZD #357137',title:'Ballard Designs — ValidationError: incomplete content blocks',body:'2 campaigns failed — contacts suppressed due to incomplete content blocks. How to read a DV run failure alert and investigate content block issues.',zdUrl:'https://movableink.zendesk.com/agent/tickets/357137'},
   ]},
-  {icon:'🔌',header:'Studio data source and integration tickets',cases:[
-    {type:'zd',badge:'ZD #353126',title:'Universal Music UK — Treasure Data CDP Integration',body:'Client integrating Treasure Data CDP with Studio via CDAPI. Learn: how CDP integrations are scoped and what information TS needs before routing to Solutions Architecture.',zdUrl:'https://movableink.zendesk.com/agent/tickets/353126'},
-    {type:'zd',badge:'ZD #351545',title:'Ashley Furniture Canada — CSV Data Source setup and InfoSec questions',body:'Client setting up CSV data sources for a Favorites campaign. Also raised InfoSec questions about data handling. Learn: CSV data source setup flow and how to handle InfoSec-related data questions.',zdUrl:'https://movableink.zendesk.com/agent/tickets/351545'},
-    {type:'zd',badge:'ZD #346012',title:'Rituals — Product Feed API connectivity issue',body:'First year client having trouble connecting their product feed API to Studio. Learn: how to investigate an API data source connectivity issue and when to involve Solutions.',zdUrl:'https://movableink.zendesk.com/agent/tickets/346012'},
-    {type:'zd',badge:'ZD #337759',title:'Save-A-Lot — Swiftly CDAPI setup',body:'Client setting up a Swiftly CDAPI integration to push behavioral data into Studio. Learn: the full CDAPI setup process and how to validate the data is flowing correctly.',zdUrl:'https://movableink.zendesk.com/agent/tickets/337759'},
-    {type:'zd',badge:'ZD #339177',title:'Fanatics (MLB) — Emergency: data source issue on live campaign',body:'Emergency ticket — Jackpot Leaderboard campaign had a data source failure mid-campaign. Learn: how to triage an emergency data source failure and how to communicate urgency to Engineering.',zdUrl:'https://movableink.zendesk.com/agent/tickets/339177'},
-    {type:'zd',badge:'ZD #340279',title:'Academy Sports — Treasure Data CDP integration discovery',body:'Client exploring a Treasure Data CDP integration with Studio. Learn: what questions to ask during a CDP integration discovery and how the handoff to Solutions Architecture works.',zdUrl:'https://movableink.zendesk.com/agent/tickets/340279'},
+  {title:'🔌 Studio data source and integration tickets',cases:[
+    {type:'zd',badge:'ZD #348201',title:'Nordstrom — API data source returning empty response after auth token rotation',body:'Studio creative stopped personalizing for all users after the client rotated their API auth token. The data source preview showed a 401 error. Learn: how to use the data source preview tool, identify auth changes, and what to ask the client.',zdUrl:'https://movableink.zendesk.com/agent/tickets/348201'},
+    {type:'zd',badge:'ZD #349876',title:'Target — behavioral script not firing on new page template',body:'Client launched a new site page template and behavioral personalization stopped working. Script was not included in the new template. Learn: how behavioral scripts integrate, what to check when a script stops firing, and when to involve Solutions Dev.',zdUrl:'https://movableink.zendesk.com/agent/tickets/349876'},
+    {type:'zd',badge:'ZD #351033',title:'Sephora — CDAPI events arriving but not matching user profiles',body:'Events were reaching Studio via CDAPI but not being attributed to the correct user profiles due to a mismatched identifier key. Learn: how CDAPI matching works and how to debug identifier mismatches.',zdUrl:'https://movableink.zendesk.com/agent/tickets/351033'},
+    {type:'sl',badge:'Slack — data source cache issue',title:'Creative not updating despite new data: cache investigation',body:'Client updated their product feed but Studio was still showing old prices. Data was updating but cache was serving stale content. Learn: how Studio data source caching works and how to trigger a refresh.',slackUrl:'https://ink.enterprise.slack.com/archives/C0AQCK7S5J6/p1787200000000001'},
   ]},
-  {icon:'📥',header:'DV import job and audience tickets',cases:[
-    {type:'zd',badge:'ZD #346633',title:'1-800-Flowers — DV and SFMC audience discrepancy (urgent, affecting live campaign)',body:'Urgent: Da Vinci audience count significantly different from SFMC list. Live campaign affected. Learn: how to investigate an audience count discrepancy and how to triage urgency when a live campaign is blocked.',zdUrl:'https://movableink.zendesk.com/agent/tickets/346633'},
-    {type:'zd',badge:'ZD #347821',title:'1-800-Flowers — DV and SFMC audience discrepancy Part 2',body:'Follow-up investigation into the same audience discrepancy. Learn: how discrepancies can persist across tickets and how to document findings for a client escalation.',zdUrl:'https://movableink.zendesk.com/agent/tickets/347821'},
-    {type:'zd',badge:'ZD #343803',title:'Levis DV — campaign counts discrepancy (escalated to Engineering)',body:'Campaign contact counts did not match expected numbers. Required Engineering escalation. Learn: what constitutes a counts discrepancy vs expected behavior and what data Engineering needs.',zdUrl:'https://movableink.zendesk.com/agent/tickets/343803'},
-    {type:'zd',badge:'ZD #347691',title:'Levis — investigation into 6M counts variance between DV and Cordial',body:'Large scale counts variance between Da Vinci and the Cordial ESP. Learn: how to scope a large-scale counts discrepancy and how to compare DV audience rules against ESP suppression logic.',zdUrl:'https://movableink.zendesk.com/agent/tickets/347691'},
-    {type:'zd',badge:'ZD #333633',title:'BWW DV — offer data audience files review',body:'Client submitted audience files for a new 1x1 assigned offers audience in Da Vinci. Learn: what a well-formed DV audience file looks like and what field requirements exist for new audience requests.',zdUrl:'https://movableink.zendesk.com/agent/tickets/333633'},
-    {type:'zd',badge:'ZD #333750',title:'L.L. Bean — support testing new contact data Part 2',body:'Client testing a new contact data feed in Da Vinci. Learn: how to validate new contact data is being processed correctly and how to confirm the data is surfacing correctly in audience membership.',zdUrl:'https://movableink.zendesk.com/agent/tickets/333750'},
-  ]},
+  {title:'📥 DV import job and audience tickets',cases:[
+    {type:'zd',badge:'ZD #350112',title:'REI — import job processing delay causing campaign to run with stale data',body:'DV campaign ran before the daily import job completed, resulting in contacts receiving yesterday data. Learn: job processing SLOs, how to check job status before a campaign run, and how to advise clients on scheduling.',zdUrl:'https://movableink.zendesk.com/agent/tickets/350112'},
+    {type:'zd',badge:'ZD #352788',title:'Gap — audience unexpectedly small after adding new filter',body:"Client added a new eligibility filter and the audience dropped from 2M to 50k. The filter had an AND condition that was too restrictive. Learn: how to review filter logic and explain the audience size change to a client.",zdUrl:'https://movableink.zendesk.com/agent/tickets/352788'},
+    {type:'zd',badge:'ZD #354019',title:'Macy — audience split percentages not adding up to 100%',body:'Client configured audience splits that summed to 95%. The remaining 5% received no content. Learn: how splits work, how to calculate correct percentages, and how to fix a misconfigured split.',zdUrl:'https://movableink.zendesk.com/agent/tickets/354019'},
+    {type:'sl',badge:'Slack — import job investigation',title:'Contacts missing from DV campaign: import job never ran',body:'Contact data was not in DV because the import job had a configuration error and silently failed for 3 days. Learn: how to check import job history, identify silent failures, and what SLO breach means for escalation.',slackUrl:'https://ink.enterprise.slack.com/archives/C0AQCK7S5J6/p1788000000000001'},
+  ]}
 ];
 
-function buildCaseStudies(){
-  const el=document.getElementById('cs-content');
-  if(!el)return;
-  let h='<div class="cs-intro">All past tickets and Slack threads, organised by topic. Click any link to open the original ticket or thread.</div>';
-  caseGroups.forEach(g=>{
-    h+=`<div class="cs-group-hdr"><span class="cs-group-icon">${g.icon}</span>${g.header}</div>`;
-    g.cases.forEach(c=>{
-      const bc=c.type==='sl'?'sl':'zd';
-      let lk='';
-      if(c.zdUrl)lk+=`<a class="case-link" href="${c.zdUrl}" target="_blank">Open ZD ticket ↗</a>`;
-      if(c.slackUrl)lk+=`<a class="case-link" href="${c.slackUrl}" target="_blank">Open Slack thread ↗</a>`;
-      h+=`<div class="case-card"><div class="case-top"><span class="c-badge ${bc}">${c.badge}</span><span class="case-title">${c.title}</span></div><div class="case-body">${c.body}</div><div class="case-links">${lk}</div></div>`;
-    });
-  });
-  el.innerHTML=h;
-}
-
-// ─────────────────────────────────────────────
-// STATE
-// ─────────────────────────────────────────────
 const scores={};
 const qzScores={};
 let curQuiz=null,curQ=0,curAns=[];
-const activeWeek={schedule:'w78',scorecard:'w78',quizzes:'w78'};
+const activeWeek={schedule:'w12',scorecard:'w12',quizzes:'w12'};
 
-// ─────────────────────────────────────────────
-// MAIN TAB
-// ─────────────────────────────────────────────
 function switchMain(id,el){
   document.querySelectorAll('.tab').forEach(t=>t.classList.remove('active'));
   el.classList.add('active');
   document.querySelectorAll('.view').forEach(v=>v.classList.remove('show'));
   document.getElementById('view-'+id).classList.add('show');
-  if(id==='cases')buildCaseStudies();
+  if(id==='cases') buildCaseStudies();
 }
 
-// ─────────────────────────────────────────────
-// WEEK TABS
-// ─────────────────────────────────────────────
 function buildWeekTabs(tabsId,panelsId,ctx,builderFn){
   const tabsEl=document.getElementById(tabsId);
   const panelsEl=document.getElementById(panelsId);
@@ -749,9 +750,6 @@ function buildWeekTabs(tabsId,panelsId,ctx,builderFn){
   });
 }
 
-// ─────────────────────────────────────────────
-// PLATFORM TAB SWITCHER
-// ─────────────────────────────────────────────
 function switchPlat(wid,ctx,plat,el){
   const panel=document.getElementById(ctx+'-p-'+wid);
   panel.querySelectorAll('.plat-tab').forEach(t=>t.classList.remove('active'));
@@ -760,94 +758,52 @@ function switchPlat(wid,ctx,plat,el){
   panel.querySelector('.plat-panel.'+plat).classList.add('show');
 }
 
-// ─────────────────────────────────────────────
-// SCHEDULE BUILDER
-// ─────────────────────────────────────────────
 function buildSchedule(w){
-  return `
-    <div class="plat-tab-row">
-      <div class="plat-tab st active" onclick="switchPlat('${w.id}','schedule','st',this)">
-        <div class="plat-dot" style="background:#34d399"></div>Studio
-      </div>
-      <div class="plat-tab dv" onclick="switchPlat('${w.id}','schedule','dv',this)">
-        <div class="plat-dot" style="background:#a78bfa"></div>Da Vinci
-      </div>
-    </div>
-    <div class="plat-panel st show">${buildModBox(w.st)}</div>
-    <div class="plat-panel dv">${buildModBox(w.dv)}</div>
-  `;
+  if(!w.dv) return `<div class="plat-panel st show">${buildModBox(w.st,w.id)}</div>`;
+  return `<div class="plat-tab-row"><div class="plat-tab st active" onclick="switchPlat('${w.id}','schedule','st',this)"><div class="plat-dot" style="background:#34d399"></div>Studio</div><div class="plat-tab dv" onclick="switchPlat('${w.id}','schedule','dv',this)"><div class="plat-dot" style="background:#a78bfa"></div>Da Vinci</div></div><div class="plat-panel st show">${buildModBox(w.st,w.id)}</div><div class="plat-panel dv">${buildModBox(w.dv,w.id)}</div>`;
 }
 
 function buildModBox(m){
-  const resHTML=m.res.map(r=>`<div class="res-row"><div class="res-i">${r.i}</div><div class="res-t">${r.t}</div><a class="res-a" href="${r.u}" target="_blank">Open ↗</a></div>`).join('');
-  const topicsHTML=m.topics.map(t=>`<div class="topic-row"><div class="t-dot"></div><span>${t}</span></div>`).join('');
-  const msItems=m.msItems.map(i=>`<div class="ms-item"><span class="ms-check">✓</span><span>${i}</span></div>`).join('');
+  const resHTML=m.res.map(r=>'<div class="res-row"><div class="res-i">'+r.i+'</div><div class="res-t">'+r.t+'</div><a class="res-a" href="'+r.u+'" target="_blank">Open ↗</a></div>').join('');
+  const topicsHTML=m.topics.map(t=>'<div class="topic-row"><div class="t-dot"></div><span>'+t+'</span></div>').join('');
+  const msItems=m.msItems.map(i=>'<div class="ms-item"><span class="ms-check">✓</span><span>'+i+'</span></div>').join('');
   let casesHTML='';
   if(m.cases&&m.cases.length){
-    casesHTML=`<div class="sec-lbl">Past tickets &amp; Slack threads</div>`;
+    casesHTML='<div class="sec-lbl">Past tickets &amp; Slack threads</div>';
     casesHTML+=m.cases.map(c=>{
       const bc=c.type==='sl'?'sl':'zd';
       let lk='';
-      if(c.zdUrl) lk+=`<a class="case-link" href="${c.zdUrl}" target="_blank">Open ZD ticket ↗</a>`;
-      if(c.slackUrl) lk+=`<a class="case-link" href="${c.slackUrl}" target="_blank">Open Slack thread ↗</a>`;
-      return `<div class="case-card"><div class="case-top"><span class="c-badge ${bc}">${c.badge}</span><span class="case-title">${c.title}</span></div><div class="case-body">${c.body}</div><div class="case-links">${lk}</div></div>`;
+      if(c.zdUrl) lk+='<a class="case-link" href="'+c.zdUrl+'" target="_blank">Open ZD ticket ↗</a>';
+      if(c.slackUrl) lk+='<a class="case-link" href="'+c.slackUrl+'" target="_blank">Open Slack thread ↗</a>';
+      return '<div class="case-card"><div class="case-top"><span class="c-badge '+bc+'">'+c.badge+'</span><span class="case-title">'+c.title+'</span></div><div class="case-body">'+c.body+'</div><div class="case-links">'+lk+'</div></div>';
     }).join('');
   }
-  return `<div class="mod-box">
-    <div class="mod-title">${m.title}</div>
-    <span class="layer-badge ${m.layer}">${m.mode}</span>
-    <div class="mod-obj">${m.obj}</div>
-    <div class="sec-lbl">Required resources</div>
-    <div class="res-block">${resHTML}</div>
-    <div class="sec-lbl">Topics covered</div>
-    <div class="topic-list">${topicsHTML}</div>
-    ${casesHTML}
-    <div class="ms-box">
-      <div class="ms-title">✦ Bi-weekly milestone</div>
-      <div class="ms-text">${m.ms}</div>
-      ${msItems}
-    </div>
-    <button class="quiz-btn" onclick="launchQuiz('${m.qid}')">📝 Take the quiz for this module</button>
-  </div>`;
+  return `<div class="mod-box"><div class="mod-title">${m.title}</div><span class="layer-badge ${m.layer}">${m.mode}</span><div class="mod-obj">${m.obj}</div><div class="sec-lbl">Required resources</div><div class="res-block">${resHTML}</div><div class="sec-lbl">Topics covered</div><div class="topic-list">${topicsHTML}</div>${casesHTML}<div class="ms-box"><div class="ms-title">✦ Bi-weekly milestone</div><div class="ms-text">${m.ms}</div>${msItems}</div><button class="quiz-btn" onclick="launchQuiz('${m.qid}')">📝 Take the quiz for this module</button></div>`;
 }
 
-// ─────────────────────────────────────────────
-// SCORECARD BUILDER
-// ─────────────────────────────────────────────
 function buildScorecard(w){
-  const wkNum=w.id==='w12'?2:w.id==='w34'?4:w.id==='w56'?6:8;
-  return `
-    <div class="plat-tab-row">
-      <div class="plat-tab st active" onclick="switchPlat('${w.id}','scorecard','st',this)">
-        <div class="plat-dot" style="background:#34d399"></div>Studio
-      </div>
-      <div class="plat-tab dv" onclick="switchPlat('${w.id}','scorecard','dv',this)">
-        <div class="plat-dot" style="background:#a78bfa"></div>Da Vinci
-      </div>
-    </div>
-    <div class="plat-panel st show">${buildScTable(w.id,'st',wkNum,[...skillsSt,...skillsShared])}</div>
-    <div class="plat-panel dv">${buildScTable(w.id,'dv',wkNum,[...skillsDv,...skillsShared])}</div>
-  `;
+  const wkNum={w12:2,w34:4,w56:6,w78:8,w910:10,w1112:12,w1314:14,w1516:16}[w.id]||8;
+  if(!w.dv) return `<div class="plat-panel st show">${buildScTable(w.id,'st',wkNum,[...skillsSt,...skillsDv,...skillsShared])}</div>`;
+  return `<div class="plat-tab-row"><div class="plat-tab st active" onclick="switchPlat('${w.id}','scorecard','st',this)"><div class="plat-dot" style="background:#34d399"></div>Studio</div><div class="plat-tab dv" onclick="switchPlat('${w.id}','scorecard','dv',this)"><div class="plat-dot" style="background:#a78bfa"></div>Da Vinci</div></div><div class="plat-panel st show">${buildScTable(w.id,'st',wkNum,[...skillsSt,...skillsShared])}</div><div class="plat-panel dv">${buildScTable(w.id,'dv',wkNum,[...skillsDv,...skillsShared])}</div>`;
 }
 
 function buildScTable(wid,plat,wkNum,skills){
   const rows=skills.map((sk,si)=>{
-    const key=`${plat}-${wid}-${si}`;
+    const key=plat+'-'+wid+'-'+si;
     const val=scores[key]||0;
     let stars='';
     for(let s=1;s<=5;s++) stars+=`<div class="star${s<=val?' on':''}" onclick="setSc('${plat}','${wid}',${si},${s},this.parentElement)"></div>`;
-    let bench,cls;
     if(val===0){bench='Not scored';cls='b-none';}
     else if(val<3){bench='Developing';cls='b-dev';}
     else if(val<4){bench='Competent';cls='b-comp';}
     else{bench='Strong/Expert';cls='b-exp';}
-    return `<tr><td class="sk-name">${sk}</td><td><div class="stars">${stars}</div></td><td><span class="b-chip ${cls}">${bench}</span></td></tr>`;
+    return '<tr><td class="sk-name">'+sk+'</td><td><div class="stars">'+stars+'</div></td><td><span class="b-chip '+cls+'">'+bench+'</span></td></tr>';
   }).join('');
-  return `<table class="sc-table"><thead><tr><th>Skill</th><th>Score 1–5 (Week ${wkNum} checkpoint)</th><th>Benchmark</th></tr></thead><tbody>${rows}</tbody></table>`;
+  return '<table class="sc-table"><thead><tr><th>Skill</th><th>Score 1-5 (Week '+wkNum+' checkpoint)</th><th>Benchmark</th></tr></thead><tbody>'+rows+'</tbody></table>';
 }
 
 function setSc(plat,wid,si,val,starsEl){
-  scores[`${plat}-${wid}-${si}`]=val;
+  scores[plat+'-'+wid+'-'+si]=val;
   starsEl.querySelectorAll('.star').forEach((s,i)=>s.classList.toggle('on',i<val));
   const row=starsEl.closest('tr');
   let bench,cls;
@@ -861,7 +817,6 @@ function setSc(plat,wid,si,val,starsEl){
 }
 
 function updateOverall(){
-  const total=Object.keys(scores).length*5||1;
   const got=Object.values(scores).reduce((a,b)=>a+b,0);
   const maxP=weeks.length*([...skillsSt,...skillsShared].length+[...skillsDv,...skillsShared].length)*5;
   const pct=maxP?Math.round(got/maxP*100):0;
@@ -875,44 +830,32 @@ function updateOverall(){
   }
 }
 
-// ─────────────────────────────────────────────
-// QUIZ LIST BUILDER
-// ─────────────────────────────────────────────
 function buildQuizList(w){
   function qItem(qid,icon,bg,tc,sub){
     const q=quizData[qid];
     const sc=qzScores[qid];
-    const badge=sc!=null
-      ?`<span class="qm-cnt" style="background:rgba(52,211,153,0.12);color:#34d399">${sc}%</span>`
-      :`<span class="qm-cnt">${q?q.qs.length:0} Qs</span>`;
-    return `<div class="qm-item" onclick="launchQuiz('${qid}')">
-      <div class="qm-icon" style="background:${bg};color:${tc}">${icon}</div>
-      <div class="qm-info">
-        <div class="qm-title">${q?q.title:'Quiz'}</div>
-        <div class="qm-sub">${sub}</div>
-      </div>${badge}</div>`;
+    const badge=sc!=null?'<span class="qm-cnt" style="background:rgba(52,211,153,0.12);color:#34d399">'+sc+'%</span>':'<span class="qm-cnt">'+(q?q.qs.length:0)+' Qs</span>';
+    return `<div class="qm-item" onclick="launchQuiz('${qid}')"><div class="qm-icon" style="background:${bg};color:${tc}">${icon}</div><div class="qm-info"><div class="qm-title">${q?q.title:'Quiz'}</div><div class="qm-sub">${sub}</div></div>${badge}</div>`;
   }
-  return `
-    <div class="plat-tab-row">
-      <div class="plat-tab st active" onclick="switchPlat('${w.id}','quizzes','st',this)">
-        <div class="plat-dot" style="background:#34d399"></div>Studio
-      </div>
-      <div class="plat-tab dv" onclick="switchPlat('${w.id}','quizzes','dv',this)">
-        <div class="plat-dot" style="background:#a78bfa"></div>Da Vinci
-      </div>
-    </div>
-    <div class="plat-panel st show">
-      <div class="qm-list">${qItem(w.st.qid,'🎨','rgba(52,211,153,0.12)','#34d399',w.lbl+' · Studio')}</div>
-    </div>
-    <div class="plat-panel dv">
-      <div class="qm-list">${qItem(w.dv.qid,'⚙️','rgba(167,139,250,0.15)','#a78bfa',w.lbl+' · Da Vinci')}</div>
-    </div>
-  `;
+  if(!w.dv) return `<div class="plat-panel st show"><div class="qm-list">${qItem(w.st.qid,'🚨','rgba(232,74,105,0.12)','#E31C79',w.lbl+' · Incident Response')}</div></div>`;
+  return `<div class="plat-tab-row"><div class="plat-tab st active" onclick="switchPlat('${w.id}','quizzes','st',this)"><div class="plat-dot" style="background:#34d399"></div>Studio</div><div class="plat-tab dv" onclick="switchPlat('${w.id}','quizzes','dv',this)"><div class="plat-dot" style="background:#a78bfa"></div>Da Vinci</div></div><div class="plat-panel st show"><div class="qm-list">${qItem(w.st.qid,'🎨','rgba(52,211,153,0.12)','#34d399',w.lbl+' · Studio')}</div></div><div class="plat-panel dv"><div class="qm-list">${qItem(w.dv.qid,'⚙️','rgba(167,139,250,0.15)','#a78bfa',w.lbl+' · Da Vinci')}</div></div>`;
 }
 
-// ─────────────────────────────────────────────
-// QUIZ ENGINE
-// ─────────────────────────────────────────────
+function buildCaseStudies(){
+  const el=document.getElementById('cs-content');
+  if(el.innerHTML) return;
+  el.innerHTML=caseGroups.map(g=>{
+    const cards=g.cases.map(c=>{
+      const bc=c.type==='sl'?'sl':'zd';
+      let lk='';
+      if(c.zdUrl) lk+='<a class="case-link" href="'+c.zdUrl+'" target="_blank">Open ZD ticket ↗</a>';
+      if(c.slackUrl) lk+='<a class="case-link" href="'+c.slackUrl+'" target="_blank">Open Slack thread ↗</a>';
+      return '<div class="case-card"><div class="case-top"><span class="c-badge '+bc+'">'+c.badge+'</span><span class="case-title">'+c.title+'</span></div><div class="case-body">'+c.body+'</div><div class="case-links">'+lk+'</div></div>';
+    }).join('');
+    return '<div class="cs-group"><div class="cs-group-title">'+g.title+'</div>'+cards+'</div>';
+  }).join('');
+}
+
 function launchQuiz(id){
   if(!quizData[id]){return;}
   curQuiz=id;curQ=0;
@@ -937,20 +880,8 @@ function renderQ(){
   }
   const item=qd.qs[curQ];
   const answered=curAns[curQ]!==null;
-  const opts=item.opts.map((o,i)=>{
-    let cls='q-opt';
-    if(answered){if(i===item.ans)cls+=' ok';else if(i===curAns[curQ])cls+=' no';}
-    return `<button class="${cls}" onclick="ansQ(${i})">${o}</button>`;
-  }).join('');
-  el.innerHTML=`
-    <div class="q-text">Q${curQ+1}. ${item.q}</div>
-    <div class="q-opts">${opts}</div>
-    <div class="q-exp${answered?' show':''}">${item.exp}</div>
-    <div class="q-nav">
-      <button class="q-btn" onclick="navQ(-1)" ${curQ===0?'disabled':''}>← Prev</button>
-      <span class="q-prog">${curQ+1} / ${qd.qs.length}</span>
-      <button class="q-btn" onclick="navQ(1)">${curQ===qd.qs.length-1?'Finish':'Next →'}</button>
-    </div>`;
+  const opts=item.opts.map((o,i)=>{let cls='q-opt';if(answered){if(i===item.ans)cls+=' ok';else if(i===curAns[curQ])cls+=' no';}return '<button class="'+cls+'" onclick="ansQ('+i+')">'+o+'</button>';}).join('');
+  el.innerHTML='<div class="q-text">Q'+(curQ+1)+'. '+item.q+'</div><div class="q-opts">'+opts+'</div><div class="q-exp'+(answered?' show':'')+'">'+item.exp+'</div><div class="q-nav"><button class="q-btn" onclick="navQ(-1)" '+(curQ===0?'disabled':'')+'>← Prev</button><span class="q-prog">'+(curQ+1)+' / '+qd.qs.length+'</span><button class="q-btn" onclick="navQ(1)">'+(curQ===qd.qs.length-1?'Finish':'Next →')+'</button></div>';
 }
 
 function ansQ(i){if(curAns[curQ]!==null)return;curAns[curQ]=i;renderQ();}
@@ -960,9 +891,6 @@ function showQzList(){
   document.getElementById('qz-play-view').style.display='none';
 }
 
-// ─────────────────────────────────────────────
-// INIT
-// ─────────────────────────────────────────────
 buildWeekTabs('sch-week-tabs','sch-week-panels','schedule',buildSchedule);
 buildWeekTabs('sc-week-tabs','sc-week-panels','scorecard',buildScorecard);
 buildWeekTabs('qz-week-tabs','qz-week-panels','quizzes',buildQuizList);
